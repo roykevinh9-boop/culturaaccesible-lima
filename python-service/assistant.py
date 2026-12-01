@@ -10,6 +10,7 @@ from functools import lru_cache
 from sklearn.pipeline import make_pipeline
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
+from application.site_knowledge import site_answer, named_event, SUPPORTS
 
 MONTHS=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre']
 INTENTS={
@@ -42,6 +43,12 @@ def reply(message,context,items,today):
     def response(answer,results=None,total=0):
         return dict(reply=answer,items=results or [],total=total,context=state,intent=predicted,
                     engine='AccesI-local-tfidf-logistic-v1',confidence=confidence)
+    knowledge = site_answer(text, state, items, today)
+    if knowledge:
+        answer, results = knowledge
+        if results: state['last_ids'] = [item['id'] for item in results[:3]]
+        return response(answer, results, len(results))
+    state.pop('choice_ids', None)
     greeting=r'(hola+|buenas(?: tardes| noches)?|buenos dias|hey|saludos|que tal)[!¡?. ,]*'
     if re.fullmatch(greeting,text):
         return response('¡Hola! Soy AccesI 👋 Te ayudo a encontrar actividades culturales de Lima por mes, día, precio y accesibilidad. Prueba «eventos baratos en noviembre» o «teatro el 18 de octubre». ¿Qué te gustaría hacer?')
@@ -49,7 +56,8 @@ def reply(message,context,items,today):
         return response('¡Con gusto! Cuando quieras, dime otra fecha, presupuesto o apoyo que necesites para tu visita.')
     if predicted=='help' and confidence>.3:
         return response('Puedo buscar la cartelera por mes o día, ordenar de barato a caro o al revés, aplicar un presupuesto y revisar apoyos como LSP o ingreso sin escalones. Recuerdo los filtros durante esta conversación: después de «eventos en noviembre», puedes decir «y los más baratos». Los resultados tienen ficha y fuente oficial. Uso IA local para reconocer intenciones y reglas para consultar los datos; no soy un modelo generativo.')
-    if re.search(r'\b(sin filtros|empezar de nuevo|reinicia|otra busqueda|todos los eventos|todas las actividades)\b',text) or text in ['todos','todas']:state={}
+    reset_search = bool(re.search(r'\b(sin filtros|empezar de nuevo|reinicia|otra busqueda|todos los eventos|todas las actividades)\b',text) or text in ['todos','todas'])
+    if reset_search: state={}
 
     # Las fechas explícitas reemplazan el periodo previo. Un día aislado hereda mes y año.
     found_month=next((i+1 for i,m in enumerate(MONTHS) if re.search(r'\b'+m+r'\b',text)),None)
@@ -91,7 +99,7 @@ def reply(message,context,items,today):
         if not 1<=state.get('month',1)<=12:state.pop('month',None)
         return response('Esa fecha no existe. Indica una fecha válida, por ejemplo «18 de octubre de 2026».')
 
-    categories={'teatro':'Teatro','concierto':'Música','musica':'Música','danza':'Danza','ballet':'Danza','museo':'Museo','exposicion':'Exposición','charla':'Charla','visita':'Visita'}
+    categories={'teatro':'Teatro','concierto':'Música','musica':'Música','danza':'Danza','ballet':'Danza','museo':'Museo','cine':'Cine','pelicula':'Cine','exposicion':'Exposición','charla':'Charla','visita':'Visita'}
     for word,value in categories.items():
         if re.search(r'\b'+word+r's?\b',text):state['category']=value;break
     for district in ['Miraflores','Cercado de Lima','San Borja','Barranco']:
@@ -102,7 +110,7 @@ def reply(message,context,items,today):
     if any(w in text for w in ['cualquier categoria','todas las disciplinas','cualquier tipo']):state.pop('category',None)
     # «Gran Teatro Nacional» no implica que la disciplina tenga que ser Teatro.
     if ('gran teatro nacional' in text or 'como llego al teatro' in text) and not re.search(r'\bteatro\b.*\ben\b',text):state.pop('category',None)
-    support_rules={'lsp':['lsp','lengua de senas'],'subtitulos':['subtitulo','subtitulado'],'audiodescripcion':['audiodescripcion'],'tactil':['tactil'],'silla_ruedas':['silla de ruedas'],'sin_escalones':['sin escalones'],'bano_adaptado':['bano adaptado']}
+    support_rules={'lsp':['lsp','lengua de senas','interprete','interpretacion'],'subtitulos':['subtitulo','subtitulado','sobretitulo'],'audiodescripcion':['audiodescripcion','audio descripcion'],'tactil':['tactil'],'silla_ruedas':['silla de ruedas'],'sin_escalones':['sin escalones','sin gradas','rampa'],'bano_adaptado':['bano adaptado','banos adaptados','bano accesible','banos accesibles']}
     needs=[code for code,words in support_rules.items() if any(w in text for w in words)]
     if needs:state['needs']=needs
     if 'sin apoyos' in text or 'sin requisitos' in text:state.pop('needs',None)
@@ -122,6 +130,8 @@ def reply(message,context,items,today):
     if any(w in text for w in ['yuyachkani','noche mali','tania libertad','amanda portales','cecilia bracamonte','camino de nora','sesiones gtn']):
         state['q']=next(w for w in ['yuyachkani','noche mali','tania libertad','amanda portales','cecilia bracamonte','camino de nora','sesiones gtn'] if w in text)
     if 'otros eventos' in text:state.pop('q',None)
+    subject = named_event(text, items, today)
+    if subject: state['q'] = norm(subject['title'])
     if predicted=='location' and confidence>.3:
         selected=[f for f in items if not state.get('venue') or f['venue']==state['venue']]
         if not state.get('venue'):
@@ -155,14 +165,14 @@ def reply(message,context,items,today):
     if 'max_price' in state:matched=[f for f in matched if f['official_price']<=state['max_price']]
     if state.get('sort'):
         matched.sort(key=lambda f:(float(f['official_price'])*(-1 if state['sort']=='desc' else 1),f['date'],f['id']))
-    else:matched.sort(key=lambda f:(f['date'],f.get('time') or '',f['id']))
+    else:matched.sort(key=lambda f:(f['date']<today.isoformat(),f['date'],f.get('time') or '',f['id']))
     labels=[]
     if state.get('month'):labels.append(f"{state.get('day','')} {MONTHS[state['month']-1]} de {state.get('year',today.year)}".strip())
     if state.get('date_from'):labels.append(state['date_from']+(' a '+state['date_to'] if state['date_from']!=state['date_to'] else ''))
     labels += [str(state[k]) for k in ['category','district','venue'] if state.get(k)]
     if 'max_price' in state:labels.append(f"hasta S/ {state['max_price']:.2f}")
     if 'min_price' in state:labels.append(f"desde S/ {state['min_price']:.2f}")
-    if state.get('needs'):labels.append('apoyos indispensables: '+', '.join(state['needs']))
+    if state.get('needs'):labels.append('apoyos indispensables: '+', '.join(SUPPORTS.get(code,code) for code in state['needs']))
     label=' · '.join(labels) or 'toda la cartelera'
     if not matched:
         answer=f'No encontré funciones para {label} en la cartelera guardada. Puedes cambiar la fecha, ampliar el presupuesto o iniciar otra búsqueda. Esto no demuestra que no existan eventos fuera de este catálogo.'
@@ -173,4 +183,6 @@ def reply(message,context,items,today):
         answer+=' Abre la ficha para revisar los apoyos, su alcance y la fuente oficial.'
     if missing and any(k in state for k in ['min_price','max_price','sort','price']):answer+=f' Excluí {missing} funciones sin precio publicado; precio desconocido no significa gratuito.'
     if 'max_price' in state or state.get('sort'):answer+=' «Desde» indica una tarifa de partida y no garantiza el precio de todas las localidades.'
+    if matched and all(f['date']<today.isoformat() for f in matched):answer+=' Estas fechas ya pasaron y pertenecen al archivo del catálogo.'
+    if not reset_search: state['last_ids'] = [f['id'] for f in matched[:3]]
     return response(answer,matched[:3],len(matched))

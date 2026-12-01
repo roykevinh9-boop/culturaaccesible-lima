@@ -46,10 +46,12 @@ def import_catalog(connection,force=False):
                     found=cursor.fetchone()
                     if found:venue_id=found[0]
                     else:
-                        cursor.execute('INSERT INTO recintos(nombre,distrito_id,direccion) VALUES(%s,%s,%s)',(*venue_key,'Consultar dirección y acceso en la fuente oficial.'))
+                        cursor.execute('INSERT INTO recintos(nombre,distrito_id,direccion) VALUES(%s,%s,%s)',(*venue_key,item.get('address') or 'Consultar dirección y acceso en la fuente oficial.'))
                         venue_id=cursor.lastrowid
                     venues[venue_key]=venue_id
                 venue_id=venues[venue_key]
+                if item.get('address'):
+                    cursor.execute('UPDATE recintos SET direccion=%s WHERE id=%s',(item['address'],venue_id))
                 cursor.execute('SELECT id FROM eventos WHERE fuente_id=%s',(item['external_id'],));found=cursor.fetchone()
                 if found:
                     event_id=found[0]
@@ -67,6 +69,13 @@ def import_catalog(connection,force=False):
                 for c in item['conditions']:
                     rid=venue_id if c['scope']=='RECINTO' else None
                     fid=function_id if c['scope']=='FUNCION' else None
+                    if rid:
+                        # Retirar únicamente el marcador vacío del importador anterior;
+                        # una declaración negativa o un registro reportado se conserva.
+                        cursor.execute('''DELETE c FROM condiciones c LEFT JOIN reportes r ON r.condicion_id=c.id
+                            WHERE c.tipo_apoyo_id=%s AND c.funcion_id=%s AND c.estado='NO_CONFIRMADO'
+                            AND c.observacion LIKE %s AND r.id IS NULL''',
+                            (supports[c['code']],function_id,'La publicación de esta función no confirma este apoyo.%'))
                     cursor.execute('SELECT id,evidencia_id FROM condiciones WHERE tipo_apoyo_id=%s AND '+('recinto_id=%s' if rid else 'funcion_id=%s'),(supports[c['code']],rid or fid))
                     condition=cursor.fetchone()
                     evidence_id=condition[1] if condition else None

@@ -30,7 +30,7 @@ public class CatalogService {
         var functions=filterCatalog(all(types),source);
         return Map.of("districts", functions.stream().map(f->f.get("district")).distinct().sorted(Comparator.comparing(Object::toString)).toList(),
           "categories", functions.stream().map(f->f.get("category")).distinct().sorted(Comparator.comparing(Object::toString)).toList(),
-          "supports", types, "today", LocalDate.now(clock).toString(), "demo", "demo".equals(source),"consulted_at","2026-10-17");
+          "supports", types, "today", LocalDate.now(clock).toString(), "demo", "demo".equals(source),"consulted_at",functions.stream().map(f->Objects.toString(f.get("consulted_at"),"")).max(String::compareTo).orElse(""));
     }
     public List<Map<String,Object>> filterCatalog(List<Map<String,Object>> items,String source) {
         if(!Set.of("official","demo","all").contains(source)) throw new IllegalArgumentException("Catálogo no reconocido.");
@@ -104,6 +104,8 @@ public class CatalogService {
         LocalDate start=null, end=null;
         switch(date==null?"all":date) {
             case "all" -> { }
+            case "upcoming" -> {start=today;end=LocalDate.MAX;}
+            case "past" -> {start=LocalDate.MIN;end=today.minusDays(1);}
             case "today" -> { start=today; end=today; }
             case "month" -> {start=today;end=today.withDayOfMonth(today.lengthOfMonth());}
             case "weekend" -> {int offset=(DayOfWeek.SATURDAY.getValue()-today.getDayOfWeek().getValue()+7)%7; if(today.getDayOfWeek()==DayOfWeek.SUNDAY) {start=today;end=today;} else {start=today.plusDays(offset);end=start.plusDays(1);}}
@@ -133,8 +135,37 @@ public class CatalogService {
         return all().stream().filter(f->((Number)f.get("id")).longValue()==id).findFirst().orElseThrow(()->new ResponseStatusException(HttpStatus.NOT_FOUND,"Función no encontrada."));
     }
 
+    @SuppressWarnings("unchecked")
+    public CatalogSearchResult searchResult(String q,String district,String category,String date,String price,List<String> needs,String source) {
+        List<String> required=needs==null?List.of():needs.stream().distinct().toList();
+        var types=repository.supportTypes();
+        if(!types.stream().map(type->type.get("code").toString()).toList().containsAll(required))throw new IllegalArgumentException("Hay un apoyo no reconocido.");
+        var base=filterCatalog(search(q,district,category,date,price,List.of()),source);
+        java.util.function.BiPredicate<Map<String,Object>,List<String>> matches=(item,codes)->{
+            var conditions=(List<Map<String,Object>>)item.get("conditions");
+            return codes.stream().allMatch(code->conditions.stream().anyMatch(condition->code.equals(condition.get("code"))&&"DISPONIBLE".equals(condition.get("state"))));
+        };
+        var items=base.stream().filter(item->matches.test(item,required)).toList();
+        Map<String,Long> counts=new LinkedHashMap<>();
+        for(var type:types){
+            String code=type.get("code").toString();var selected=new ArrayList<>(required);if(!selected.contains(code))selected.add(code);
+            counts.put(code,base.stream().filter(item->matches.test(item,selected)).count());
+        }
+        List<Map<String,Object>> relaxations=new ArrayList<>();
+        if(items.isEmpty())for(String code:required){
+            var remaining=required.stream().filter(value->!value.equals(code)).toList();
+            long count=base.stream().filter(item->matches.test(item,remaining)).count();
+            if(count>0)relaxations.add(Map.of("code",code,"total",count));
+        }
+        return new CatalogSearchResult(items,counts,base.size(),relaxations);
+    }
+
     public Map<String,Object> report(long functionId,Long conditionId,String comment) {
         detail(functionId);
+        if (conditionId != null && repository.conditions(functionId).stream()
+                .noneMatch(row -> ((Number) row.get("id")).longValue() == conditionId)) {
+            throw new IllegalArgumentException("Selecciona un apoyo de esta función.");
+        }
         String value=comment==null?"":comment.trim();
         if(value.length()<10 || value.length()>1000) throw new IllegalArgumentException("Escribe entre 10 y 1000 caracteres.");
         long id=repository.createReport(functionId,conditionId,value);

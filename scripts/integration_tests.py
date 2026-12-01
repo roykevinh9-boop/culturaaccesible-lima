@@ -1,5 +1,5 @@
 """Pruebas HTTP contra Java, Python y MySQL reales. Iniciar la demo antes de ejecutarlas."""
-from datetime import datetime
+from datetime import datetime, date
 from pathlib import Path
 import json
 import os
@@ -18,6 +18,17 @@ def request(path,payload=None,source='demo'):
         with urllib.request.urlopen(req,timeout=12) as response:return response.status,json.load(response)
     except urllib.error.HTTPError as exc:return exc.code,json.load(exc)
 
+def demo_evidence_is_current():
+    """La evidencia sembrada dura 30 días desde su creación, no desde cada prueba."""
+    import pymysql
+    config=json.loads((ROOT/'.local/runtime.json').read_text())
+    with pymysql.connect(host='127.0.0.1',port=config['db_port'],user=config['db_user'],password=config['db_password'],database=config['db_name']) as db:
+        with db.cursor() as cursor:
+            cursor.execute('SELECT valida_hasta FROM evidencias WHERE id=1')
+            expiry=cursor.fetchone()[0]
+    _,meta=request('/api/metadata')
+    return expiry is None or expiry>=date.fromisoformat(meta['today'])
+
 class IntegrationTests(unittest.TestCase):
     def test_01_health_real_mysql(self):
         status,data=request('/api/health');self.assertEqual(status,200);self.assertEqual(data['database'],'mysql')
@@ -28,9 +39,9 @@ class IntegrationTests(unittest.TestCase):
     def test_04_unknown_price_not_free(self):
         _,free=request('/api/functions?price=free');_,unknown=request('/api/functions?price=unknown');self.assertEqual({f['id'] for f in free['items']},{2,5});self.assertEqual({f['id'] for f in unknown['items']},{4,8})
     def test_05_lsp_expired_is_excluded(self):
-        _,data=request('/api/functions?needs=lsp');self.assertEqual([f['id'] for f in data['items']],[1])
+        _,data=request('/api/functions?needs=lsp');self.assertEqual([f['id'] for f in data['items']],[1] if demo_evidence_is_current() else [])
     def test_06_multiple_supports(self):
-        _,data=request('/api/functions?needs=audiodescripcion&needs=tactil');self.assertEqual([f['id'] for f in data['items']],[2])
+        _,data=request('/api/functions?needs=audiodescripcion&needs=tactil');self.assertEqual([f['id'] for f in data['items']],[2] if demo_evidence_is_current() else [])
     def test_07_expired_condition(self):
         _,data=request('/api/functions/6');condition=next(c for c in data['conditions'] if c['code']=='lsp');self.assertEqual(condition['state'],'NO_CONFIRMADO');self.assertIn('vencida',condition['verification_note'])
     def test_08_missing_evidence(self):
@@ -63,14 +74,14 @@ class IntegrationTests(unittest.TestCase):
     def test_23_metadata(self):
         status,data=request('/api/metadata');self.assertEqual(status,200);self.assertEqual(len(data['supports']),7);self.assertEqual(len(data['districts']),4)
     def test_25_official_default_catalog(self):
-        status,data=request('/api/functions',source='official');self.assertEqual(status,200);self.assertEqual(data['total'],49);self.assertTrue(all(not f['demo'] and f['image_url'].startswith('https://') and f['official_url'].startswith('https://') for f in data['items']))
+        status,data=request('/api/functions',source='official');self.assertEqual(status,200);self.assertEqual(data['total'],len(json.loads((ROOT/'database/seeds/catalogo-oficial.json').read_text(encoding='utf-8'))['items']));self.assertTrue(all(not f['demo'] and (f['image_url'] is None or f['image_url'].startswith('https://')) and f['official_url'].startswith('https://') for f in data['items']))
     def test_26_nullable_hours_are_preserved(self):
         _,data=request('/api/functions',source='official');self.assertTrue(any(f['time'] is None for f in data['items']));self.assertFalse(any(f['time']=='00:00:00' for f in data['items']))
     def test_27_invalid_source(self):self.assertEqual(request('/api/functions',source='inventado')[0],400)
     def test_28_official_metadata(self):
         _,data=request('/api/metadata',source='official');self.assertFalse(data['demo']);self.assertIn('San Borja',data['districts'])
     def test_29_all_catalogs_are_explicit(self):
-        _,data=request('/api/functions',source='all');self.assertEqual(data['total'],57);self.assertEqual(sum(f['demo'] for f in data['items']),8)
+        _,data=request('/api/functions',source='all');self.assertEqual(data['total'],len(json.loads((ROOT/'database/seeds/catalogo-oficial.json').read_text(encoding='utf-8'))['items'])+8);self.assertEqual(sum(f['demo'] for f in data['items']),8)
     def test_30_catalog_import_is_idempotent(self):
         import pymysql,sys
         sys.path.insert(0,str(ROOT/'scripts'))

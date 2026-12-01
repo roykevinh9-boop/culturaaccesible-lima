@@ -79,6 +79,7 @@ def setup(mysql_bin,port):
         from catalog_import import migrate, import_catalog
         migrate(connection)
         import_catalog(connection)
+        execute_sql(connection,ROOT/'database/migrations/05_cuentas_y_visitas.sql')
         with connection.cursor() as cursor:
             cursor.execute("CREATE USER IF NOT EXISTS 'cal_app'@'127.0.0.1' IDENTIFIED BY %s",(config["db_password"],))
             cursor.execute("GRANT SELECT, INSERT, UPDATE, DELETE ON culturaaccesible.* TO 'cal_app'@'127.0.0.1'")

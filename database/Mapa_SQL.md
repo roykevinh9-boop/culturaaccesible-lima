@@ -8,7 +8,9 @@ database/
 ├── seeds/
 │   ├── 02_demo.sql
 │   └── catalogo-oficial.json
-├── migrations/04_normalizar_catalogos.sql
+├── migrations/
+│   ├── 04_normalizar_catalogos.sql
+│   └── 05_cuentas_y_visitas.sql
 ├── procedures/
 │   ├── manifest.json
 │   ├── catalog/
@@ -17,6 +19,7 @@ database/
 │   │   ├── cal_function_conditions.sql
 │   │   └── cal_support_types.sql
 │   ├── reports/cal_create_report.sql
+│   ├── accounts/                    Cuentas, sesiones y visitas del MVP2
 │   └── system/cal_health.sql
 ├── permissions/cal_app_execute.sql
 ├── queries/03_consultas.sql
@@ -34,19 +37,23 @@ database/
 | seeds/02_demo.sql | Cargar los ejemplos académicos identificados como ficticios |
 | queries/03_consultas.sql | Consultas manuales de revisión; no se copian al código Java |
 | migrations/04_normalizar_catalogos.sql | Migrar categorías y distritos; el inicio guarda respaldo privado |
+| migrations/05_cuentas_y_visitas.sql | Agregar usuarios, sesiones y visitas guardadas sin reemplazar el catálogo |
 | workbench/05_modelo_workbench.sql | Importar la estructura del modelo físico en Workbench |
 | validation/06_verificar_integridad.sql | Revisar relaciones y recuentos sin modificar datos |
 | exports/CulturaAccesibleLima.sql | Instalación completa alternativa con la instantánea oficial y los ejemplos |
-| seeds/catalogo-oficial.json | Instantánea recuperada el 17/10/2026 para el importador |
-| procedures/manifest.json | Orden de instalación, ubicación y parámetros de las seis rutinas |
+| seeds/catalogo-oficial.json | Catálogo con fecha y procedencia por ficha; ampliado el 25/11/2026 |
+| procedures/manifest.json | Orden de instalación, ubicación y parámetros de las catorce rutinas |
 | procedures/catalog/*.sql | Funciones, condiciones y tipos de apoyo |
 | procedures/reports/cal_create_report.sql | Validación y escritura de reportes; devuelve el identificador |
+| procedures/accounts/*.sql | Ocho procedimientos para cuentas, sesiones y listas personales |
 | procedures/system/cal_health.sql | Comprobación de la conexión |
-| permissions/cal_app_execute.sql | Permisos EXECUTE de la cuenta existente sobre esas seis rutinas |
+| permissions/cal_app_execute.sql | Permisos EXECUTE de la cuenta existente sobre las catorce rutinas |
 
 ## Orden de instalación
 
-`Abrir-demo.cmd` prepara esquema, migración, datos y procedimientos. El inicio y las pruebas usan las nuevas rutas. Para una instalación manual puede usarse `exports/CulturaAccesibleLima.sql` y luego las seis rutinas en el orden de `procedures/manifest.json`, seguidas de sus permisos. Los archivos de modelado, consultas y validación son herramientas de revisión, no migraciones adicionales.
+`Abrir-demo.cmd` prepara esquema, migraciones, datos y procedimientos. El inicio y las pruebas usan las nuevas rutas. La exportación histórica no incluye las cuentas del MVP2: para una instalación manual se debe aplicar además `migrations/05_cuentas_y_visitas.sql` y luego las catorce rutinas en el orden de `procedures/manifest.json`, seguidas de sus permisos. Los archivos de modelado, consultas y validación son herramientas de revisión, no migraciones adicionales.
+
+Las contraseñas se almacenan como hashes PBKDF2 con sal individual. Las sesiones almacenan el hash de un token aleatorio y una fecha de vencimiento. Cada visita pertenece a un usuario por clave foránea; los procedimientos reciben su identificador desde la sesión validada en Java, no desde un usuario elegido por el navegador.
 
 `cal_catalog_conditions` recupera condiciones agrupables por función en una sola llamada de lectura. Mantiene el orden de precedencia de la rutina individual y evita repetir las consultas de condiciones y tipos de apoyo por cada tarjeta.
 

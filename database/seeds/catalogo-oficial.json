@@ -1,7 +1,7 @@
 {
   "source": "https://culturaaccesible-lima-mvp1.dag126.chatgpt.site/",
-  "consulted_at": "2026-10-17",
-  "note": "Instantánea recuperada de la cartelera del equipo. Enlaces y fotografías de los organizadores; revisar la fuente oficial para cambios. Los horarios solo se incluyen cuando se comprobaron en su fuente.",
+  "consulted_at": "2026-11-25",
+  "note": "Cartelera base del 17/10/2026 ampliada el 25/11/2026 con programación y accesibilidad de fuentes primarias. Cada función conserva su fecha de consulta; los ejemplos ficticios siguen separados.",
   "items": [
     {
       "external_id": "mali-activity-48539",
@@ -179,22 +179,6 @@
           "reviewed_at": "2026-10-17"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/yuyachkani-antes-de-irnos-para-siempre",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -225,8 +209,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/yuyachkani-antes-de-irnos-para-siempre",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-yuyachkani-antes-de-irnos-para-siempre-2026-10-18",
@@ -254,22 +255,6 @@
           "reviewed_at": "2026-10-17"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/yuyachkani-antes-de-irnos-para-siempre",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -300,8 +285,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/yuyachkani-antes-de-irnos-para-siempre",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "mali-activity-48031",
@@ -479,22 +481,6 @@
           "reviewed_at": "2026-10-17"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/raices-de-jauja-noche-de-gala-andina",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -525,8 +511,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/raices-de-jauja-noche-de-gala-andina",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-orquesta-sinfonica-nacional-de-jazz-foxtrot-y-gershwin-2026-10-23",
@@ -554,22 +557,6 @@
           "reviewed_at": "2026-09-23"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/orquesta-sinfonica-nacional-de-jazz-foxtrot-y-gershwin",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -600,8 +587,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/orquesta-sinfonica-nacional-de-jazz-foxtrot-y-gershwin",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-visita-gtn-accesible-2-2026-10-23",
@@ -629,22 +633,6 @@
           "reviewed_at": "2026-09-23"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/visita-gtn-accesible-2",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -675,8 +663,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/visita-gtn-accesible-2",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-tania-libertad-2026-10-24",
@@ -704,22 +709,6 @@
           "reviewed_at": "2026-10-17"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/tania-libertad",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -750,8 +739,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/tania-libertad",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-el-peru-en-un-solo-canto-2026-10-25",
@@ -779,22 +785,6 @@
           "reviewed_at": "2026-10-17"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/el-peru-en-un-solo-canto",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -825,8 +815,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/el-peru-en-un-solo-canto",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "mali-47825",
@@ -929,22 +936,6 @@
           "reviewed_at": "2026-10-17"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/ballet-folclorico-nacional-retablo-criollo-herencia-de-la-costa",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -975,8 +966,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/ballet-folclorico-nacional-retablo-criollo-herencia-de-la-costa",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "mali-41310",
@@ -1079,22 +1087,6 @@
           "reviewed_at": "2026-10-17"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/ballet-folclorico-nacional-retablo-criollo-herencia-de-la-costa",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -1125,8 +1117,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/ballet-folclorico-nacional-retablo-criollo-herencia-de-la-costa",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-ballet-folclorico-nacional-retablo-criollo-herencia-de-la-costa-2026-11-01",
@@ -1154,22 +1163,6 @@
           "reviewed_at": "2026-10-17"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/ballet-folclorico-nacional-retablo-criollo-herencia-de-la-costa",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -1200,8 +1193,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/ballet-folclorico-nacional-retablo-criollo-herencia-de-la-costa",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-ballet-folclorico-nacional-retablo-criollo-herencia-de-la-costa-2026-11-02",
@@ -1229,22 +1239,6 @@
           "reviewed_at": "2026-10-17"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/ballet-folclorico-nacional-retablo-criollo-herencia-de-la-costa",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -1275,8 +1269,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/ballet-folclorico-nacional-retablo-criollo-herencia-de-la-costa",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-ballet-folclorico-nacional-retablo-criollo-herencia-de-la-costa-2026-11-03",
@@ -1304,22 +1315,6 @@
           "reviewed_at": "2026-10-17"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/ballet-folclorico-nacional-retablo-criollo-herencia-de-la-costa",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -1350,8 +1345,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/ballet-folclorico-nacional-retablo-criollo-herencia-de-la-costa",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-ballet-folclorico-nacional-retablo-criollo-herencia-de-la-costa-2026-11-04",
@@ -1379,22 +1391,6 @@
           "reviewed_at": "2026-10-17"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/ballet-folclorico-nacional-retablo-criollo-herencia-de-la-costa",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -1425,8 +1421,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/ballet-folclorico-nacional-retablo-criollo-herencia-de-la-costa",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-coro-nacional-de-ninos-del-peru-estampas-criollas-0-2026-11-05",
@@ -1454,22 +1467,6 @@
           "reviewed_at": "2026-10-17"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/coro-nacional-de-ninos-del-peru-estampas-criollas-0",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -1500,8 +1497,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/coro-nacional-de-ninos-del-peru-estampas-criollas-0",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-orquesta-sinfonica-nacional-concierto-0-2026-11-06",
@@ -1529,22 +1543,6 @@
           "reviewed_at": "2026-09-23"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/orquesta-sinfonica-nacional-concierto-0",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -1575,8 +1573,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/orquesta-sinfonica-nacional-concierto-0",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-amy-gutierrez-mi-primer-gran-teatro-2026-11-07",
@@ -1604,22 +1619,6 @@
           "reviewed_at": "2026-10-17"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/amy-gutierrez-mi-primer-gran-teatro",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -1650,8 +1649,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/amy-gutierrez-mi-primer-gran-teatro",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-cecilia-bracamonte-gracias-por-tanto-2026-11-08",
@@ -1679,22 +1695,6 @@
           "reviewed_at": "2026-10-17"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/cecilia-bracamonte-gracias-por-tanto",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -1725,8 +1725,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/cecilia-bracamonte-gracias-por-tanto",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-gran-gala-lirica-solistas-de-la-opera-del-teatro-colon-2026-11-10",
@@ -1754,22 +1771,6 @@
           "reviewed_at": "2026-10-17"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/gran-gala-lirica-solistas-de-la-opera-del-teatro-colon",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -1800,8 +1801,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/gran-gala-lirica-solistas-de-la-opera-del-teatro-colon",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-amanda-portales-arte-puro-ii-2026-11-12",
@@ -1829,22 +1847,6 @@
           "reviewed_at": "2026-10-17"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/amanda-portales-arte-puro-ii",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -1875,8 +1877,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/amanda-portales-arte-puro-ii",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-amanda-portales-arte-puro-ii-2026-11-13",
@@ -1904,22 +1923,6 @@
           "reviewed_at": "2026-10-17"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/amanda-portales-arte-puro-ii",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -1950,8 +1953,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/amanda-portales-arte-puro-ii",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "mali-activity-48793",
@@ -2054,22 +2074,6 @@
           "reviewed_at": "2026-09-23"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/sesiones-gtn-1",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -2100,8 +2104,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/sesiones-gtn-1",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-soniem-2026-11-17",
@@ -2129,22 +2150,6 @@
           "reviewed_at": "2026-09-23"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/soniem",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -2175,8 +2180,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/soniem",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-sinfonia-por-el-peru-0-2026-11-18",
@@ -2204,22 +2226,6 @@
           "reviewed_at": "2026-10-17"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/sinfonia-por-el-peru-0",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -2250,8 +2256,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/sinfonia-por-el-peru-0",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-orquesta-sinfonica-nacional-concierto-1-2026-11-20",
@@ -2279,22 +2302,6 @@
           "reviewed_at": "2026-09-23"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/orquesta-sinfonica-nacional-concierto-1",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -2325,8 +2332,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/orquesta-sinfonica-nacional-concierto-1",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-visita-gtn-accesible-3-2026-11-20",
@@ -2354,22 +2378,6 @@
           "reviewed_at": "2026-09-23"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/visita-gtn-accesible-3",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -2400,8 +2408,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/visita-gtn-accesible-3",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-mi-primer-sinfonico-como-en-los-90s-2026-11-21",
@@ -2429,22 +2454,6 @@
           "reviewed_at": "2026-10-17"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/mi-primer-sinfonico-como-en-los-90s",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -2475,8 +2484,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/mi-primer-sinfonico-como-en-los-90s",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-mi-primer-sinfonico-como-en-los-90s-2026-11-22",
@@ -2504,22 +2530,6 @@
           "reviewed_at": "2026-10-17"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/mi-primer-sinfonico-como-en-los-90s",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -2550,8 +2560,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/mi-primer-sinfonico-como-en-los-90s",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-sesiones-gtn-2-2026-11-25",
@@ -2579,22 +2606,6 @@
           "reviewed_at": "2026-09-23"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/sesiones-gtn-2",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -2625,8 +2636,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/sesiones-gtn-2",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "mali-41311",
@@ -2729,22 +2757,6 @@
           "reviewed_at": "2026-09-23"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/ballet-nacional-2",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -2775,8 +2787,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/ballet-nacional-2",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-ballet-nacional-2-2026-11-29",
@@ -2804,22 +2833,6 @@
           "reviewed_at": "2026-09-23"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/ballet-nacional-2",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -2850,8 +2863,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/ballet-nacional-2",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-ballet-nacional-2-2026-11-30",
@@ -2879,22 +2909,6 @@
           "reviewed_at": "2026-09-23"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/ballet-nacional-2",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -2925,8 +2939,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/ballet-nacional-2",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-ballet-nacional-2-2026-12-01",
@@ -2954,22 +2985,6 @@
           "reviewed_at": "2026-09-23"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/ballet-nacional-2",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -3000,8 +3015,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/ballet-nacional-2",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-ballet-nacional-2-2026-12-02",
@@ -3029,22 +3061,6 @@
           "reviewed_at": "2026-09-23"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/ballet-nacional-2",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -3075,8 +3091,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/ballet-nacional-2",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-ballet-nacional-2-2026-12-03",
@@ -3104,22 +3137,6 @@
           "reviewed_at": "2026-09-23"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/ballet-nacional-2",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -3150,8 +3167,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/ballet-nacional-2",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-ballet-nacional-2-2026-12-04",
@@ -3179,22 +3213,6 @@
           "reviewed_at": "2026-09-23"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/ballet-nacional-2",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -3225,8 +3243,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/ballet-nacional-2",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-ballet-nacional-2-2026-12-05",
@@ -3254,22 +3289,6 @@
           "reviewed_at": "2026-09-23"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/ballet-nacional-2",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -3300,8 +3319,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/ballet-nacional-2",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-ballet-nacional-2-2026-12-06",
@@ -3329,22 +3365,6 @@
           "reviewed_at": "2026-09-23"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/ballet-nacional-2",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -3375,8 +3395,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/ballet-nacional-2",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-visita-gtn-accesible-4-2026-12-10",
@@ -3404,22 +3441,6 @@
           "reviewed_at": "2026-09-23"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/visita-gtn-accesible-4",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -3450,8 +3471,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/visita-gtn-accesible-4",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-orquesta-sinfonica-nacional-concierto-2-2026-12-11",
@@ -3479,22 +3517,6 @@
           "reviewed_at": "2026-09-23"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/orquesta-sinfonica-nacional-concierto-2",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -3525,8 +3547,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/orquesta-sinfonica-nacional-concierto-2",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-hohoho-sinfonico-2026-12-17",
@@ -3554,22 +3593,6 @@
           "reviewed_at": "2026-09-23"
         },
         {
-          "code": "sin_escalones",
-          "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica rampas y ascensores en el recinto; confirma la ruta y operación para esta función.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "bano_adaptado",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/hohoho-sinfonico",
-          "reviewed_at": "2026-10-17"
-        },
-        {
           "code": "lsp",
           "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
@@ -3600,8 +3623,25 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://granteatronacional.pe/evento/hohoho-sinfonico",
           "reviewed_at": "2026-10-17"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
-      ]
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "mali-41312",
@@ -3675,6 +3715,535 @@
           "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
           "source_url": "https://mali.pe/es/etn/noche-mali/noche-mali-9/",
           "reviewed_at": "2026-10-17"
+        }
+      ]
+    },
+    {
+      "external_id": "accecine-kayara-2026-11-24",
+      "title": "Kayara, la princesa inca · AcceCine",
+      "description": "Función especial de Cine inclusivo infantil. Ingreso solo con invitación para los grupos participantes; la publicación no ofrece reserva abierta al público. Versión adaptada con LSP, audiodescripción y subtitulado descriptivo.",
+      "category": "Cine",
+      "district": "La Victoria",
+      "venue": "Cineplanet Santa Catalina",
+      "date": "2026-11-24",
+      "time": "10:00:00",
+      "official_price": 0,
+      "price_from": false,
+      "official_url": "https://www.accecine.org/index.php",
+      "image_url": "https://www.accecine.org/images/kayara.jpg",
+      "image_alt": "Afiche de Kayara, la princesa inca, publicado por AcceCine",
+      "image_credit": "AcceCine / Tunche Films",
+      "consulted_at": "2026-11-25",
+      "conditions": [
+        {
+          "code": "silla_ruedas",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "lsp",
+          "state": "DISPONIBLE",
+          "scope": "FUNCION",
+          "note": "El festival anuncia la adaptación de Kayara en Lengua de Señas Peruana para Cine inclusivo infantil.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "subtitulos",
+          "state": "DISPONIBLE",
+          "scope": "FUNCION",
+          "note": "El festival anuncia subtitulado descriptivo para esta versión de Kayara.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "audiodescripcion",
+          "state": "DISPONIBLE",
+          "scope": "FUNCION",
+          "note": "El festival anuncia audiodescripción para esta versión de Kayara.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "tactil",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "external_id": "accecine-kayara-2026-11-25",
+      "title": "Kayara, la princesa inca · AcceCine",
+      "description": "Función especial de Cine inclusivo infantil. Ingreso solo con invitación para los grupos participantes; la publicación no ofrece reserva abierta al público. Versión adaptada con LSP, audiodescripción y subtitulado descriptivo.",
+      "category": "Cine",
+      "district": "Independencia",
+      "venue": "Cineplanet Norte",
+      "date": "2026-11-25",
+      "time": "10:00:00",
+      "official_price": 0,
+      "price_from": false,
+      "official_url": "https://www.accecine.org/index.php",
+      "image_url": "https://www.accecine.org/images/kayara.jpg",
+      "image_alt": "Afiche de Kayara, la princesa inca, publicado por AcceCine",
+      "image_credit": "AcceCine / Tunche Films",
+      "consulted_at": "2026-11-25",
+      "conditions": [
+        {
+          "code": "silla_ruedas",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "lsp",
+          "state": "DISPONIBLE",
+          "scope": "FUNCION",
+          "note": "El festival anuncia la adaptación de Kayara en Lengua de Señas Peruana para Cine inclusivo infantil.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "subtitulos",
+          "state": "DISPONIBLE",
+          "scope": "FUNCION",
+          "note": "El festival anuncia subtitulado descriptivo para esta versión de Kayara.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "audiodescripcion",
+          "state": "DISPONIBLE",
+          "scope": "FUNCION",
+          "note": "El festival anuncia audiodescripción para esta versión de Kayara.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "tactil",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "external_id": "accecine-kayara-2026-11-26",
+      "title": "Kayara, la princesa inca · AcceCine",
+      "description": "Función especial de Cine inclusivo infantil. Ingreso solo con invitación para los grupos participantes; la publicación no ofrece reserva abierta al público. Versión adaptada con LSP, audiodescripción y subtitulado descriptivo.",
+      "category": "Cine",
+      "district": "Cercado de Lima",
+      "venue": "Cineplanet Centro Cívico",
+      "date": "2026-11-26",
+      "time": "10:00:00",
+      "official_price": 0,
+      "price_from": false,
+      "official_url": "https://www.accecine.org/index.php",
+      "image_url": "https://www.accecine.org/images/kayara.jpg",
+      "image_alt": "Afiche de Kayara, la princesa inca, publicado por AcceCine",
+      "image_credit": "AcceCine / Tunche Films",
+      "consulted_at": "2026-11-25",
+      "conditions": [
+        {
+          "code": "silla_ruedas",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "lsp",
+          "state": "DISPONIBLE",
+          "scope": "FUNCION",
+          "note": "El festival anuncia la adaptación de Kayara en Lengua de Señas Peruana para Cine inclusivo infantil.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "subtitulos",
+          "state": "DISPONIBLE",
+          "scope": "FUNCION",
+          "note": "El festival anuncia subtitulado descriptivo para esta versión de Kayara.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "audiodescripcion",
+          "state": "DISPONIBLE",
+          "scope": "FUNCION",
+          "note": "El festival anuncia audiodescripción para esta versión de Kayara.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "tactil",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "external_id": "accecine-cenarebe-2026-11-25",
+      "title": "Milagros, una osa extraordinaria · AcceCine",
+      "description": "Proyección de la programación descentralizada de AcceCine en Lima. El festival anuncia audiodescripción y subtitulado descriptivo en sus películas e ingreso libre. Consulta aforo y cambios con el organizador.",
+      "category": "Cine",
+      "district": "Lince",
+      "venue": "Auditorio principal de CENAREBE",
+      "address": "Calle Manuel Gómez 435, Lince, Lima.",
+      "date": "2026-11-25",
+      "time": "17:00:00",
+      "official_price": 0,
+      "price_from": false,
+      "official_url": "https://www.accecine.org/index.php",
+      "image_url": null,
+      "image_alt": null,
+      "image_credit": "AcceCine",
+      "consulted_at": "2026-11-25",
+      "conditions": [
+        {
+          "code": "silla_ruedas",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "lsp",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "subtitulos",
+          "state": "DISPONIBLE",
+          "scope": "FUNCION",
+          "note": "La programación del festival anuncia subtitulado descriptivo en sus películas.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "audiodescripcion",
+          "state": "DISPONIBLE",
+          "scope": "FUNCION",
+          "note": "La programación del festival anuncia audiodescripción en sus películas.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "tactil",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "external_id": "accecine-cenarebe-2026-11-26",
+      "title": "Nada sobre nosotros · AcceCine",
+      "description": "Proyección de la programación descentralizada de AcceCine en Lima. El festival anuncia audiodescripción y subtitulado descriptivo en sus películas e ingreso libre. Consulta aforo y cambios con el organizador.",
+      "category": "Cine",
+      "district": "Lince",
+      "venue": "Auditorio principal de CENAREBE",
+      "address": "Calle Manuel Gómez 435, Lince, Lima.",
+      "date": "2026-11-26",
+      "time": "17:00:00",
+      "official_price": 0,
+      "price_from": false,
+      "official_url": "https://www.accecine.org/index.php",
+      "image_url": null,
+      "image_alt": null,
+      "image_credit": "AcceCine",
+      "consulted_at": "2026-11-25",
+      "conditions": [
+        {
+          "code": "silla_ruedas",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "lsp",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "subtitulos",
+          "state": "DISPONIBLE",
+          "scope": "FUNCION",
+          "note": "La programación del festival anuncia subtitulado descriptivo en sus películas.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "audiodescripcion",
+          "state": "DISPONIBLE",
+          "scope": "FUNCION",
+          "note": "La programación del festival anuncia audiodescripción en sus películas.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "tactil",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "external_id": "accecine-cenarebe-2026-11-27",
+      "title": "Un mundo para Julius · AcceCine",
+      "description": "Proyección de la programación descentralizada de AcceCine en Lima. El festival anuncia audiodescripción y subtitulado descriptivo en sus películas e ingreso libre. Consulta aforo y cambios con el organizador.",
+      "category": "Cine",
+      "district": "Lince",
+      "venue": "Auditorio principal de CENAREBE",
+      "address": "Calle Manuel Gómez 435, Lince, Lima.",
+      "date": "2026-11-27",
+      "time": "17:00:00",
+      "official_price": 0,
+      "price_from": false,
+      "official_url": "https://www.accecine.org/index.php",
+      "image_url": null,
+      "image_alt": null,
+      "image_credit": "AcceCine",
+      "consulted_at": "2026-11-25",
+      "conditions": [
+        {
+          "code": "silla_ruedas",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "lsp",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "subtitulos",
+          "state": "DISPONIBLE",
+          "scope": "FUNCION",
+          "note": "La programación del festival anuncia subtitulado descriptivo en sus películas.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "audiodescripcion",
+          "state": "DISPONIBLE",
+          "scope": "FUNCION",
+          "note": "La programación del festival anuncia audiodescripción en sus películas.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "tactil",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://www.accecine.org/index.php",
+          "reviewed_at": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "external_id": "gtn-14-aniversario-2026",
+      "title": "14.° Aniversario del Gran Teatro Nacional",
+      "description": "Registro histórico del concierto del 12 de julio de 2026. La publicación anunció LSP y sobretítulos en vivo, espacios reservados para sillas de ruedas e ingreso libre con inscripción. La función ya se realizó.",
+      "category": "Música",
+      "district": "San Borja",
+      "venue": "Gran Teatro Nacional",
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima.",
+      "date": "2026-07-12",
+      "time": "18:00:00",
+      "official_price": 0,
+      "price_from": false,
+      "official_url": "https://granteatronacional.pe/evento/14deg-aniversario-del-gran-teatro-nacional",
+      "image_url": "https://granteatronacional.pe/sites/default/files/ImagenesEvento/gtn14.jpg",
+      "image_alt": "Afiche del 14.° aniversario del Gran Teatro Nacional",
+      "image_credit": "Gran Teatro Nacional",
+      "consulted_at": "2026-11-25",
+      "conditions": [
+        {
+          "code": "silla_ruedas",
+          "state": "DISPONIBLE",
+          "scope": "FUNCION",
+          "note": "La publicación de esta función anunció espacios reservados para usuarios de silla de ruedas.",
+          "source_url": "https://granteatronacional.pe/evento/14deg-aniversario-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "Infraestructura publicada por el GTN: rampas, ascensores y baños adaptados. Confirmar ubicación y operación con el recinto.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "Infraestructura publicada por el GTN: rampas, ascensores y baños adaptados. Confirmar ubicación y operación con el recinto.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "lsp",
+          "state": "DISPONIBLE",
+          "scope": "FUNCION",
+          "note": "La publicación de esta función anunció interpretación en Lengua de Señas Peruana.",
+          "source_url": "https://granteatronacional.pe/evento/14deg-aniversario-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "subtitulos",
+          "state": "DISPONIBLE",
+          "scope": "FUNCION",
+          "note": "La publicación de esta función anunció sobretítulos en vivo.",
+          "source_url": "https://granteatronacional.pe/evento/14deg-aniversario-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "audiodescripcion",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://granteatronacional.pe/evento/14deg-aniversario-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "tactil",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La programación no confirma este apoyo para esta función. Consulta al organizador.",
+          "source_url": "https://granteatronacional.pe/evento/14deg-aniversario-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
         }
       ]
     }

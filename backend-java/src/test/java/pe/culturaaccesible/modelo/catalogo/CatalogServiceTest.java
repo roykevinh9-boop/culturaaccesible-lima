@@ -51,6 +51,16 @@ class CatalogServiceTest {
     @Test void noMatchesReturnsEmpty(){assertTrue(service.search("palabrainexistente","","","all","all",null).isEmpty());}
     @Test void invalidReportNeverWrites(){assertThrows(IllegalArgumentException.class,()->service.report(1L,null,"   "));assertEquals(0,repository.writes);}
     @Test void validReportHasPendingState(){assertEquals("PENDIENTE",service.report(1L,null,"Fuente desactualizada").get("state"));assertEquals(1,repository.writes);}
+    @Test void reportCanIdentifyAConditionOfThisFunction(){
+        repository.rows=List.of(condition("DISPONIBLE","FUNCION","Fuente",null));
+        assertEquals("PENDIENTE",service.report(1L,2L,"Revisar la interpretación de esta función").get("state"));
+        assertEquals(1,repository.writes);
+    }
+    @Test void reportCannotReferenceAnotherFunctionCondition(){
+        repository.rows=List.of(condition("DISPONIBLE","FUNCION","Fuente",null));
+        assertThrows(IllegalArgumentException.class,()->service.report(1L,999L,"Comentario sobre otra función"));
+        assertEquals(0,repository.writes);
+    }
     @Test void unknownFunctionIsNotFound(){assertThrows(org.springframework.web.server.ResponseStatusException.class,()->service.detail(999));}
     @Test void saturdayWeekendIncludesSunday(){function.put("event_date","2026-10-18");assertEquals(1,service.search("","","","weekend","all",null).size());function.put("event_date","2026-10-19");assertTrue(service.search("","","","weekend","all",null).isEmpty());}
 }

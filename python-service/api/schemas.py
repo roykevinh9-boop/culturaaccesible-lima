@@ -18,6 +18,8 @@ class ChatContext(BaseModel):
     min_price: float|None=Field(default=None,ge=0,le=100000,allow_inf_nan=False)
     max_price: float|None=Field(default=None,ge=0,le=100000,allow_inf_nan=False)
     needs: list[Literal['lsp','subtitulos','audiodescripcion','tactil','silla_ruedas','sin_escalones','bano_adaptado']]=Field(default_factory=list,max_length=7)
+    last_ids: list[StrictInt] = Field(default_factory=list, max_length=3)
+    choice_ids: list[StrictInt] = Field(default_factory=list, max_length=3)
     @model_validator(mode='after')
     def complete_range(self):
         if bool(self.date_from)!=bool(self.date_to):raise ValueError('Indica ambas fechas del periodo.')
@@ -49,4 +51,9 @@ class EstimateInput(BaseModel):
     categoria: str = Field(min_length=1,max_length=50)
     distrito: str = Field(min_length=1,max_length=60)
     mes: StrictInt = Field(ge=1,le=12)
+
+class SpeechInput(BaseModel):
+    model_config = ConfigDict(extra='forbid')
+    text: str = Field(min_length=1, max_length=1200)
+    voice: Literal['camila', 'alex'] = 'camila'
 

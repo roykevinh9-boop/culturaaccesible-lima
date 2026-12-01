@@ -29,7 +29,7 @@ public class ChatService {
             if(response.statusCode()==422)throw new ResponseStatusException(HttpStatus.BAD_REQUEST,"Revisa la consulta y los filtros del chat. Puedes iniciar una nueva conversación.");
             if(response.statusCode()!=200)throw new java.io.IOException();
             Map<String,Object> result=json.readValue(response.body(),new TypeReference<>(){});
-            result.put("source",source);result.put("catalog_note","Instantánea recuperada el 17/10/2026. Consulta cambios con el organizador.");
+            result.put("source",source);result.put("catalog_note","Revisa la fecha y la fuente de cada ficha. Consulta cambios con el organizador.");
             return result;
         }catch(ResponseStatusException e){throw e;}
         catch(InterruptedException e){Thread.currentThread().interrupt();throw unavailable();}

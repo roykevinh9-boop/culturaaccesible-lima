@@ -1,10 +1,11 @@
 import {$,element} from '../views/catalog-view.js';
+import {openDialog,dialogOrigin} from './dialog-controller.js';
 
 /** Controlador de conversación. Guarda filtros durante la sesión; nunca contraseñas ni historial persistente. */
 export class ChatController {
   constructor(model,view){this.model=model;this.view=view;this.context={};this.turn=0;}
   start(){
-    for(const id of ['assistant-button','chat-launcher'])$(id).addEventListener('click',()=>{$('assistant-dialog').showModal();$('chat-input').focus();});
+    for(const id of ['assistant-button','chat-launcher'])$(id).addEventListener('click',()=>openDialog($('assistant-dialog'),$(id),$('chat-input')));
     $('close-assistant').addEventListener('click',()=>$('assistant-dialog').close());
     $('chat-reset').addEventListener('click',()=>this.reset());
     $('chat-source').addEventListener('change',()=>this.reset());
@@ -15,7 +16,7 @@ export class ChatController {
   }
   reset(focus=true){
     this.abort?.abort();this.turn++;this.context={};$('chat-log').replaceChildren();$('chat-send').disabled=false;$('chat-log').setAttribute('aria-busy','false');$('chat-status').textContent='';$('chat-input').value='';
-    this.bubble('AccesI','¡Hola! Soy AccesI 👋 Puedes buscar por mes, día, presupuesto y accesibilidad. Prueba «eventos en noviembre» y después «y los más baratos». También respondo a un simple «hola».');
+    this.bubble('AccesI','Hola, soy AccesI. Te ayudo a encontrar eventos, entender sus apoyos y usar esta página. Puedes preguntar «¿Qué hay con audiodescripción?», «¿Cómo guardo una visita?» o «¿Qué apoyos tiene Kayara?».');
     if($('chat-source').value==='demo')this.bubble('AccesI','Estás en ejemplos ficticios del curso. Sus precios, recintos y apoyos no representan eventos reales.');
     if(focus)$('chat-input').focus();
   }
@@ -40,7 +41,7 @@ export class ChatController {
     if(item.image_url){try{const url=new URL(item.image_url);if(url.protocol==='https:'){const img=element('img');img.src=url.href;img.alt=item.image_alt||`Afiche de ${item.title}`;img.loading='lazy';img.addEventListener('error',()=>img.hidden=true,{once:true});row.append(img);}}catch{}}
     else{const mark=element('span','','✦');mark.setAttribute('aria-hidden','true');row.append(mark);}
     const body=element('div');body.append(element('h3','',item.title),element('p','',`${item.date} · ${item.time?item.time.slice(0,5):'Horario por confirmar'} · ${item.district}`),element('p','chat-price',this.view.price(item)));
-    const actions=element('div','chat-result-actions');const detail=element('button','','Ver ficha y apoyos');detail.type='button';detail.setAttribute('aria-label',`Ver ficha de ${item.title}, ${item.date}`);detail.addEventListener('click',()=>{$('assistant-dialog').close();this.view.onOpen(item.id,$('assistant-button'));});actions.append(detail);
+    const actions=element('div','chat-result-actions');const detail=element('button','','Ver ficha y apoyos');detail.type='button';detail.setAttribute('aria-label',`Ver ficha de ${item.title}, ${item.date}`);detail.addEventListener('click',()=>{const origin=dialogOrigin($('assistant-dialog'));$('assistant-dialog').close();this.view.onOpen(item.id,origin);});actions.append(detail);
     const official=this.view.link(item.official_url,'Fuente oficial');if(official&&!item.demo)actions.append(official);body.append(actions);row.append(body);return row;
   }
   bottom(){$('chat-log').scrollTop=$('chat-log').scrollHeight;}

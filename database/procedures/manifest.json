@@ -34,5 +34,68 @@
       "p_condition_id",
       "p_comment"
     ]
+  },
+  {
+    "name": "cal_account_by_email",
+    "file": "accounts/cal_account_by_email.sql",
+    "inputs": [
+      "p_email"
+    ]
+  },
+  {
+    "name": "cal_create_account",
+    "file": "accounts/cal_create_account.sql",
+    "inputs": [
+      "p_name",
+      "p_email",
+      "p_password_hash"
+    ]
+  },
+  {
+    "name": "cal_open_session",
+    "file": "accounts/cal_open_session.sql",
+    "inputs": [
+      "p_user_id",
+      "p_token_hash",
+      "p_expires_utc"
+    ]
+  },
+  {
+    "name": "cal_account_by_session",
+    "file": "accounts/cal_account_by_session.sql",
+    "inputs": [
+      "p_token_hash"
+    ]
+  },
+  {
+    "name": "cal_end_session",
+    "file": "accounts/cal_end_session.sql",
+    "inputs": [
+      "p_token_hash"
+    ]
+  },
+  {
+    "name": "cal_saved_ids",
+    "file": "accounts/cal_saved_ids.sql",
+    "inputs": [
+      "p_user_id"
+    ]
+  },
+  {
+    "name": "cal_save_function",
+    "file": "accounts/cal_save_function.sql",
+    "inputs": [
+      "p_user_id",
+      "p_function_id",
+      "p_saved"
+    ]
+  },
+  {
+    "name": "cal_merge_visits",
+    "file": "accounts/cal_merge_visits.sql",
+    "inputs": [
+      "p_user_id",
+      "p_ids"
+    ]
   }
 ]

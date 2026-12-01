@@ -18,6 +18,7 @@ class ProcedureTests(unittest.TestCase):
         with cls.db.cursor() as c:c.execute(f'CREATE DATABASE {cls.name} CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci')
         cls.db.select_db(cls.name)
         execute_sql(cls.db,ROOT/'database/schema/01_schema.sql');execute_sql(cls.db,ROOT/'database/seeds/02_demo.sql')
+        execute_sql(cls.db,ROOT/'database/migrations/05_cuentas_y_visitas.sql')
         install(cls.db)
 
     @classmethod
@@ -87,7 +88,7 @@ class ProcedureTests(unittest.TestCase):
             with app.cursor() as c:
                 c.callproc('cal_health');self.assertEqual(c.fetchone()[0],1)
                 while c.nextset():pass
-                c.callproc('cal_list_functions');self.assertEqual(len(c.fetchall()),57)
+                c.callproc('cal_list_functions');self.assertEqual(len(c.fetchall()),len(json.loads((ROOT/'database/seeds/catalogo-oficial.json').read_text(encoding='utf-8'))['items'])+8)
                 while c.nextset():pass
 
 if __name__=='__main__':

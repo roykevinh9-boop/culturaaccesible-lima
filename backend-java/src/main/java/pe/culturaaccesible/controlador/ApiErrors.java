@@ -25,6 +25,9 @@ public class ApiErrors {
                 case "category" -> "Selecciona una disciplina.";
                 case "district" -> "Selecciona un distrito.";
                 case "source" -> "Selecciona la cartelera o los ejemplos del curso.";
+                case "name" -> "Escribe un nombre de 2 a 80 caracteres.";
+                case "email" -> "Escribe un correo válido.";
+                case "password" -> "Usa una contraseña de 15 a 128 caracteres.";
                 default -> "Revisa este campo.";
             };
             fields.putIfAbsent(error.getField(),message);
