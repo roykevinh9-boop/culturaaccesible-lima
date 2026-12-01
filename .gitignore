@@ -5,6 +5,7 @@
 backend-java/target/
 app/*.jar
 .env
+netlify-dist/
 *.log
 .idea/
 *.iml

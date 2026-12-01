@@ -1,0 +1,3 @@
+[build]
+command = "node scripts/build_netlify.mjs"
+publish = "netlify-dist"

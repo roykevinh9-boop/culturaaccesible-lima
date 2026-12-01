@@ -1,0 +1,10 @@
+.git
+.local
+.env
+.env.*
+**/__pycache__
+**/.pytest_cache
+backend-java/target
+app
+docs
+*.bundle

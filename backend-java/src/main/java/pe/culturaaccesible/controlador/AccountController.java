@@ -5,6 +5,7 @@ import jakarta.validation.Valid;
 import jakarta.validation.constraints.*;
 import java.net.URI;
 import java.util.*;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.*;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;
@@ -15,9 +16,13 @@ import pe.culturaaccesible.modelo.cuentas.*;
 public class AccountController {
     private static final String COOKIE="cal_session";
     private final AccountService accounts;
+    private final String webOrigin;
     private final Map<String,AttemptWindow> attempts=new HashMap<>();
     private record AttemptWindow(long started,int count) {}
-    public AccountController(AccountService accounts) { this.accounts=accounts; }
+    public AccountController(AccountService accounts,@Value("${cal.web-origin:}") String webOrigin) {
+        this.accounts=accounts;
+        this.webOrigin=webOrigin;
+    }
     public record Registration(@NotBlank @Size(min=2,max=80) String name,@NotBlank @Email @Size(max=254) String email,@NotNull @Size(min=15,max=128) String password) {}
     public record Login(@NotBlank @Email @Size(max=254) String email,@NotNull @Size(min=1,max=128) String password) {}
     public record MergeInput(@NotNull @Size(max=100) List<@NotNull @Positive Long> ids) {}
@@ -64,6 +69,7 @@ public class AccountController {
         if(!request.isSecure() && !Set.of("127.0.0.1","localhost","::1","[::1]").contains(request.getServerName()))throw new ResponseStatusException(HttpStatus.UPGRADE_REQUIRED,"Para usar cuentas en un servidor público se necesita HTTPS.");
         String origin=request.getHeader("Origin");
         if(origin!=null){
+            if(request.isSecure() && origin.startsWith("https://") && origin.equals(webOrigin))return;
             try {
                 URI uri=URI.create(origin);int port=uri.getPort()<0?("https".equals(uri.getScheme())?443:80):uri.getPort();
                 if(!request.getScheme().equals(uri.getScheme()) || !request.getServerName().equalsIgnoreCase(Objects.toString(uri.getHost(),"")) || request.getServerPort()!=port || uri.getRawUserInfo()!=null)throw new IllegalArgumentException();

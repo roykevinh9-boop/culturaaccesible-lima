@@ -34,3 +34,24 @@ Repositorio público: https://github.com/roykevinh9-boop/culturaaccesible-lima
 Tablero privado: https://trello.com/b/ykyaVYXr/culturaaccesible-lima-semana-10
 
 El tablero requiere acceso de su titular. Las contraseñas y los datos locales de MySQL se mantienen fuera del código publicado.
+
+## Publicar el MVP2 con Netlify y Railway
+
+1. Crea un proyecto en Railway y añade un servicio MySQL privado con almacenamiento persistente. Añade un servicio web desde la rama `main` de este repositorio. Railway detectará el `Dockerfile`, que incluye Java y el servicio Python.
+2. En las variables del servicio web, usa referencias al servicio MySQL. Si el servicio se llama `MySQL`, los valores son los siguientes. Configura `CAL_DB_PASSWORD` en Railway como una contraseña nueva, aleatoria y de al menos 24 caracteres.
+
+   | Variable del servicio web | Valor |
+   |---|---|
+   | `CAL_MYSQL_HOST` | `${{MySQL.MYSQLHOST}}` |
+   | `CAL_MYSQL_PORT` | `${{MySQL.MYSQLPORT}}` |
+   | `CAL_MYSQL_SCHEMA` | `${{MySQL.MYSQLDATABASE}}` |
+   | `CAL_MYSQL_ADMIN_USER` | `${{MySQL.MYSQLUSER}}` |
+   | `CAL_MYSQL_ADMIN_PASSWORD` | `${{MySQL.MYSQLPASSWORD}}` |
+   | `CAL_DB_PASSWORD` | Contraseña aleatoria de la cuenta de ejecución. |
+   | `CAL_WEB_ORIGIN` | `https://culturaaccesible.netlify.app` |
+
+3. En **Settings → Deploy**, configura **Pre-Deploy Command** como `python scripts/deploy_database.py` y **Healthcheck Path** como `/api/health`. El script prepara el esquema con el catálogo del repositorio y crea la cuenta de ejecución. El servidor funciona con esa cuenta, con permisos limitados. Genera el dominio HTTPS del servicio web en **Networking**. Mantén MySQL en la red privada.
+4. En el sitio de Netlify, agrega `CAL_BACKEND_URL` como variable de compilación con el dominio HTTPS del servicio web. Vuelve a desplegar desde `main`. El archivo `netlify.toml` prepara la interfaz y la regla que reenvía `/api/*` al servidor.
+5. Comprueba `/api/health`, `/api/functions` y el recorrido de registro, guardado, cierre e inicio de sesión desde el dominio de Netlify. Usa una cuenta de prueba para la demostración.
+
+La instalación pública parte de la cartelera incluida en Git y de los ejemplos académicos. Las cuentas, sesiones y visitas de la PC quedan en la base local.
