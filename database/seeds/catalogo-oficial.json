@@ -1,6 +1,6 @@
 {
   "source": "https://culturaaccesible-lima-mvp1.dag126.chatgpt.site/",
-  "consulted_at": "2026-11-25",
+  "consulted_at": "2026-12-01",
   "note": "Cartelera base del 17/10/2026 ampliada el 25/11/2026 con programación y accesibilidad de fuentes primarias. Cada función conserva su fecha de consulta; los ejemplos ficticios siguen separados.",
   "items": [
     {
@@ -3423,14 +3423,14 @@
       "district": "San Borja",
       "venue": "Gran Teatro Nacional",
       "date": "2026-12-10",
-      "time": null,
+      "time": "17:00",
       "official_price": null,
       "price_from": false,
       "official_url": "https://granteatronacional.pe/evento/visita-gtn-accesible-4",
       "image_url": "https://granteatronacional.pe/sites/default/files/styles/370x305/public/ImagenesEvento/visitaGTN26marzo_1_4.jpg?itok=LW7xhjwW",
       "image_alt": "Afiche oficial de Visita GTN accesible",
       "image_credit": "Gran Teatro Nacional",
-      "consulted_at": "2026-10-17",
+      "consulted_at": "2026-12-01",
       "conditions": [
         {
           "code": "silla_ruedas",
@@ -3442,11 +3442,11 @@
         },
         {
           "code": "lsp",
-          "state": "NO_CONFIRMADO",
+          "state": "DISPONIBLE",
           "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
+          "note": "El GTN confirma interpretación completa en Lengua de Señas Peruana durante la visita guiada.",
           "source_url": "https://granteatronacional.pe/evento/visita-gtn-accesible-4",
-          "reviewed_at": "2026-10-17"
+          "reviewed_at": "2026-12-01"
         },
         {
           "code": "subtitulos",
@@ -4246,6 +4246,614 @@
           "reviewed_at": "2026-11-25"
         }
       ]
+    },
+    {
+      "external_id": "mali-feria-patio-navidad-2026-12-04",
+      "title": "Feria del Patio · Edición Navidad",
+      "description": "Feria de diseño y arte local con talleres, charlas y música. Revisa la programación gratuita de cada día.",
+      "category": "Feria",
+      "district": "Cercado de Lima",
+      "venue": "Museo de Arte de Lima",
+      "date": "2026-12-04",
+      "time": "12:00",
+      "official_price": 0,
+      "price_from": false,
+      "official_url": "https://mali.pe/es/activity/feria-del-patio-edicion-navidad/",
+      "image_url": null,
+      "image_alt": null,
+      "image_credit": "MALI",
+      "consulted_at": "2026-12-01",
+      "conditions": [
+        {
+          "code": "silla_ruedas",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://mali.pe/es/activity/feria-del-patio-edicion-navidad/",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El MALI publica rampas y ascensores en el recinto; confirma la ruta y operación para esta actividad.",
+          "source_url": "https://mali.pe/es/visitas/",
+          "reviewed_at": "2026-09-23"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El MALI publica baños acondicionados en el recinto; confirma ubicación y disponibilidad durante la actividad.",
+          "source_url": "https://mali.pe/es/visitas/",
+          "reviewed_at": "2026-09-23"
+        },
+        {
+          "code": "lsp",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://mali.pe/es/activity/feria-del-patio-edicion-navidad/",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "subtitulos",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://mali.pe/es/activity/feria-del-patio-edicion-navidad/",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "audiodescripcion",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://mali.pe/es/activity/feria-del-patio-edicion-navidad/",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "tactil",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://mali.pe/es/activity/feria-del-patio-edicion-navidad/",
+          "reviewed_at": "2026-12-01"
+        }
+      ],
+      "address": "Av. 9 de diciembre 125, Parque de la Exposición."
+    },
+    {
+      "external_id": "mali-feria-patio-navidad-2026-12-05",
+      "title": "Feria del Patio · Edición Navidad",
+      "description": "Feria de diseño y arte local con talleres, charlas y música. Revisa la programación gratuita de cada día.",
+      "category": "Feria",
+      "district": "Cercado de Lima",
+      "venue": "Museo de Arte de Lima",
+      "date": "2026-12-05",
+      "time": "12:00",
+      "official_price": 0,
+      "price_from": false,
+      "official_url": "https://mali.pe/es/activity/feria-del-patio-edicion-navidad/",
+      "image_url": null,
+      "image_alt": null,
+      "image_credit": "MALI",
+      "consulted_at": "2026-12-01",
+      "conditions": [
+        {
+          "code": "silla_ruedas",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://mali.pe/es/activity/feria-del-patio-edicion-navidad/",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El MALI publica rampas y ascensores en el recinto; confirma la ruta y operación para esta actividad.",
+          "source_url": "https://mali.pe/es/visitas/",
+          "reviewed_at": "2026-09-23"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El MALI publica baños acondicionados en el recinto; confirma ubicación y disponibilidad durante la actividad.",
+          "source_url": "https://mali.pe/es/visitas/",
+          "reviewed_at": "2026-09-23"
+        },
+        {
+          "code": "lsp",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://mali.pe/es/activity/feria-del-patio-edicion-navidad/",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "subtitulos",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://mali.pe/es/activity/feria-del-patio-edicion-navidad/",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "audiodescripcion",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://mali.pe/es/activity/feria-del-patio-edicion-navidad/",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "tactil",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://mali.pe/es/activity/feria-del-patio-edicion-navidad/",
+          "reviewed_at": "2026-12-01"
+        }
+      ],
+      "address": "Av. 9 de diciembre 125, Parque de la Exposición."
+    },
+    {
+      "external_id": "mali-feria-patio-navidad-2026-12-06",
+      "title": "Feria del Patio · Edición Navidad",
+      "description": "Feria de diseño y arte local con talleres, charlas y música. Revisa la programación gratuita de cada día.",
+      "category": "Feria",
+      "district": "Cercado de Lima",
+      "venue": "Museo de Arte de Lima",
+      "date": "2026-12-06",
+      "time": "12:00",
+      "official_price": 0,
+      "price_from": false,
+      "official_url": "https://mali.pe/es/activity/feria-del-patio-edicion-navidad/",
+      "image_url": null,
+      "image_alt": null,
+      "image_credit": "MALI",
+      "consulted_at": "2026-12-01",
+      "conditions": [
+        {
+          "code": "silla_ruedas",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://mali.pe/es/activity/feria-del-patio-edicion-navidad/",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El MALI publica rampas y ascensores en el recinto; confirma la ruta y operación para esta actividad.",
+          "source_url": "https://mali.pe/es/visitas/",
+          "reviewed_at": "2026-09-23"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El MALI publica baños acondicionados en el recinto; confirma ubicación y disponibilidad durante la actividad.",
+          "source_url": "https://mali.pe/es/visitas/",
+          "reviewed_at": "2026-09-23"
+        },
+        {
+          "code": "lsp",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://mali.pe/es/activity/feria-del-patio-edicion-navidad/",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "subtitulos",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://mali.pe/es/activity/feria-del-patio-edicion-navidad/",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "audiodescripcion",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://mali.pe/es/activity/feria-del-patio-edicion-navidad/",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "tactil",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://mali.pe/es/activity/feria-del-patio-edicion-navidad/",
+          "reviewed_at": "2026-12-01"
+        }
+      ],
+      "address": "Av. 9 de diciembre 125, Parque de la Exposición."
+    },
+    {
+      "external_id": "cce-manchapecho-2026-12-04",
+      "title": "Cuerpo Atardecer: Manchapecho",
+      "description": "Obra de danza del colectivo La Trenza. Ingreso gratuito con inscripción previa. El conversatorio posterior cuenta con interpretación en LSP.",
+      "category": "Danza",
+      "district": "Pueblo Libre",
+      "venue": "Complejo Arqueológico Mateo Salado",
+      "date": "2026-12-04",
+      "time": "18:00",
+      "official_price": 0,
+      "price_from": false,
+      "official_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-manchapecho",
+      "image_url": null,
+      "image_alt": null,
+      "image_credit": "Centro Cultural de España en Lima",
+      "consulted_at": "2026-12-01",
+      "conditions": [
+        {
+          "code": "silla_ruedas",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-manchapecho",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-manchapecho",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-manchapecho",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "lsp",
+          "state": "DISPONIBLE",
+          "scope": "FUNCION",
+          "note": "La interpretación en LSP está anunciada para el conversatorio posterior a la obra.",
+          "source_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-manchapecho",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "subtitulos",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-manchapecho",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "audiodescripcion",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-manchapecho",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "tactil",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-manchapecho",
+          "reviewed_at": "2026-12-01"
+        }
+      ],
+      "address": null
+    },
+    {
+      "external_id": "cce-manchapecho-2026-12-05",
+      "title": "Cuerpo Atardecer: Manchapecho",
+      "description": "Obra de danza del colectivo La Trenza. Ingreso gratuito con inscripción previa. El conversatorio posterior cuenta con interpretación en LSP.",
+      "category": "Danza",
+      "district": "Pueblo Libre",
+      "venue": "Complejo Arqueológico Mateo Salado",
+      "date": "2026-12-05",
+      "time": "18:00",
+      "official_price": 0,
+      "price_from": false,
+      "official_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-manchapecho",
+      "image_url": null,
+      "image_alt": null,
+      "image_credit": "Centro Cultural de España en Lima",
+      "consulted_at": "2026-12-01",
+      "conditions": [
+        {
+          "code": "silla_ruedas",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-manchapecho",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-manchapecho",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-manchapecho",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "lsp",
+          "state": "DISPONIBLE",
+          "scope": "FUNCION",
+          "note": "La interpretación en LSP está anunciada para el conversatorio posterior a la obra.",
+          "source_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-manchapecho",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "subtitulos",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-manchapecho",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "audiodescripcion",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-manchapecho",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "tactil",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-manchapecho",
+          "reviewed_at": "2026-12-01"
+        }
+      ],
+      "address": null
+    },
+    {
+      "external_id": "cce-lejos-del-cuerpo-2026-12-05",
+      "title": "Cuerpo Atardecer: Lejos del cuerpo",
+      "description": "Clase maestra de danza con Luz Gutiérrez para personas con experiencia en trabajo corporal. Ingreso gratuito con inscripción previa.",
+      "category": "Taller",
+      "district": "San Borja",
+      "venue": "Auditorio Los Incas · Ministerio de Cultura",
+      "date": "2026-12-05",
+      "time": "10:00",
+      "official_price": 0,
+      "price_from": false,
+      "official_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-lejos-del-cuerpo",
+      "image_url": null,
+      "image_alt": null,
+      "image_credit": "Centro Cultural de España en Lima",
+      "consulted_at": "2026-12-01",
+      "conditions": [
+        {
+          "code": "silla_ruedas",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-lejos-del-cuerpo",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-lejos-del-cuerpo",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-lejos-del-cuerpo",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "lsp",
+          "state": "DISPONIBLE",
+          "scope": "FUNCION",
+          "note": "El Centro Cultural de España confirma interpretación en Lengua de Señas Peruana durante la clase.",
+          "source_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-lejos-del-cuerpo",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "subtitulos",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-lejos-del-cuerpo",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "audiodescripcion",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-lejos-del-cuerpo",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "tactil",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://ccelima.aecid.es/web/cc-lima/w/cuerpo-atardecer-lejos-del-cuerpo",
+          "reviewed_at": "2026-12-01"
+        }
+      ],
+      "address": null
+    },
+    {
+      "external_id": "gtn-gala-de-navidad-8-2026-12-15",
+      "title": "Gala de Navidad",
+      "description": "Música, danza y canto con los Elencos Nacionales del Perú. Consulta la página oficial para conocer la venta de entradas.",
+      "category": "Música",
+      "district": "San Borja",
+      "venue": "Gran Teatro Nacional",
+      "date": "2026-12-15",
+      "time": "20:00",
+      "official_price": null,
+      "price_from": false,
+      "official_url": "https://granteatronacional.pe/evento/gala-de-navidad-8",
+      "image_url": "https://granteatronacional.pe/sites/default/files/ImagenesEvento/gala-navidad-2_0.jpg",
+      "image_alt": "Afiche oficial de Gala de Navidad",
+      "image_credit": "Gran Teatro Nacional",
+      "consulted_at": "2026-12-01",
+      "conditions": [
+        {
+          "code": "silla_ruedas",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El teatro publica espacios para silla de ruedas en el recinto; cupos para esta función por confirmar.",
+          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
+          "reviewed_at": "2026-09-23"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "lsp",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://granteatronacional.pe/evento/gala-de-navidad-8",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "subtitulos",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://granteatronacional.pe/evento/gala-de-navidad-8",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "audiodescripcion",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://granteatronacional.pe/evento/gala-de-navidad-8",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "tactil",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://granteatronacional.pe/evento/gala-de-navidad-8",
+          "reviewed_at": "2026-12-01"
+        }
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
+    },
+    {
+      "external_id": "gtn-gala-de-navidad-8-2026-12-16",
+      "title": "Gala de Navidad",
+      "description": "Música, danza y canto con los Elencos Nacionales del Perú. Consulta la página oficial para conocer la venta de entradas.",
+      "category": "Música",
+      "district": "San Borja",
+      "venue": "Gran Teatro Nacional",
+      "date": "2026-12-16",
+      "time": "20:00",
+      "official_price": null,
+      "price_from": false,
+      "official_url": "https://granteatronacional.pe/evento/gala-de-navidad-8",
+      "image_url": "https://granteatronacional.pe/sites/default/files/ImagenesEvento/gala-navidad-2_0.jpg",
+      "image_alt": "Afiche oficial de Gala de Navidad",
+      "image_credit": "Gran Teatro Nacional",
+      "consulted_at": "2026-12-01",
+      "conditions": [
+        {
+          "code": "silla_ruedas",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El teatro publica espacios para silla de ruedas en el recinto; cupos para esta función por confirmar.",
+          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
+          "reviewed_at": "2026-09-23"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "reviewed_at": "2026-11-25"
+        },
+        {
+          "code": "lsp",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://granteatronacional.pe/evento/gala-de-navidad-8",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "subtitulos",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://granteatronacional.pe/evento/gala-de-navidad-8",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "audiodescripcion",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://granteatronacional.pe/evento/gala-de-navidad-8",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "code": "tactil",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "note": "La publicación de esta actividad no especifica este apoyo. Confírmalo con el organizador.",
+          "source_url": "https://granteatronacional.pe/evento/gala-de-navidad-8",
+          "reviewed_at": "2026-12-01"
+        }
+      ],
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     }
   ]
 }
