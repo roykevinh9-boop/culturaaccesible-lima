@@ -6,6 +6,7 @@ import time
 import pymysql
 
 from catalog_import import import_catalog
+from hosting_credentials import app_password
 from install_procedures import install, procedure_scripts
 from setup_database import ROOT, execute_sql
 
@@ -38,9 +39,7 @@ def main():
     schema = os.environ.get('CAL_MYSQL_SCHEMA', 'railway')
     if not re.fullmatch(r'[a-z][a-z0-9_]{0,48}', schema) or schema == 'culturaaccesible':
         raise ValueError('Configura un esquema exclusivo para el despliegue.')
-    password = os.environ['CAL_DB_PASSWORD']
-    if len(password) < 24 or password == os.environ['CAL_MYSQL_ADMIN_PASSWORD']:
-        raise ValueError('Usa una contraseña independiente de al menos 24 caracteres para la app.')
+    password = app_password(os.environ)
     routines = procedure_scripts()
     with connect() as db:
         with db.cursor() as cursor:

@@ -7,6 +7,7 @@ import time
 from pathlib import Path
 from urllib.error import URLError
 from urllib.request import urlopen
+from hosting_credentials import app_password
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -31,14 +32,12 @@ def main():
     env.update(
         CAL_BIND_ADDRESS='0.0.0.0', CAL_FORWARD_HEADERS='native',
         CAL_PYTHON_URL='http://127.0.0.1:8001', CAL_DB_USER='cal_public_app',
+        CAL_DB_PASSWORD=app_password(os.environ),
         CAL_DB_URL=(
             f'jdbc:mysql://{host}:{port}/{schema}?connectionTimeZone=America/Lima'
             '&sslMode=REQUIRED&noAccessToProcedureBodies=true'
         ),
     )
-    if 'CAL_DB_PASSWORD' not in env:
-        raise RuntimeError('Falta la variable CAL_DB_PASSWORD.')
-
     def terminate(_signal, _frame):
         raise SystemExit(0)
 

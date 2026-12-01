@@ -22,7 +22,7 @@ COPY --chown=cultura:cultura database/schema ./database/schema
 COPY --chown=cultura:cultura database/migrations ./database/migrations
 COPY --chown=cultura:cultura database/procedures ./database/procedures
 COPY --chown=cultura:cultura database/seeds ./database/seeds
-COPY --chown=cultura:cultura scripts/catalog_import.py scripts/install_procedures.py scripts/setup_database.py scripts/deploy_database.py scripts/start_hosted.py ./scripts/
+COPY --chown=cultura:cultura scripts/catalog_import.py scripts/install_procedures.py scripts/setup_database.py scripts/deploy_database.py scripts/start_hosted.py scripts/hosting_credentials.py ./scripts/
 RUN mkdir /app/.local && chown cultura:cultura /app/.local
 USER cultura
 CMD ["python", "scripts/start_hosted.py"]

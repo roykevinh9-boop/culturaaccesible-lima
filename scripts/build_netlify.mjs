@@ -1,6 +1,10 @@
 import { cp, mkdir, rm, writeFile } from 'node:fs/promises';
 
-const backend = process.env.CAL_BACKEND_URL;
+const productionSite = 'https://culturaaccesible.netlify.app';
+const railwayOrigin = 'https://culturaaccesible-lima-production.up.railway.app';
+const isProductionSite = process.env.CONTEXT === 'production' &&
+  process.env.URL?.replace(/\/$/, '') === productionSite;
+const backend = process.env.CAL_BACKEND_URL || (isProductionSite ? railwayOrigin : '');
 let origin;
 if (backend) {
   const url = new URL(backend);
