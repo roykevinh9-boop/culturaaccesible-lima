@@ -12,6 +12,13 @@ export class CatalogController {
   constructor(model,view){this.model=model;this.view=view;this.requestNumber=0;this.detailNumber=0;this.origin=null;this.metadata=null;}
   async start(){
     document.querySelectorAll('dialog').forEach(bindDialogKeyboard);
+    const helpMenu=document.querySelector('.nav-help');
+    helpMenu.addEventListener('keydown',event=>{
+      if(event.key!=='Escape'||!helpMenu.open)return;
+      event.preventDefault();
+      helpMenu.open=false;
+      helpMenu.querySelector('summary').focus();
+    });
     this.account=new AccountModel(this.model);
     this.accountController=new AccountController(this.account,this.view);this.accountController.start();
     this.planning=new PlanningController(this.model,this.view,this.account);

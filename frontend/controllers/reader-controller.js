@@ -21,7 +21,7 @@ export class ReaderController {
 
   start() {
     this.mount(document.getElementById('page-reader'), {
-      id: 'page-reader', label: 'Escuchar esta página',
+      id: 'page-reader', label: 'Escuchar esta página', collapseOptions: true,
       scopes: [['main', 'Contenido principal'], ['introduccion', 'Presentación'], ['catalogo', 'Catálogo'], ['estados', 'Estados de los apoyos']],
     }, () => {
       const value = this.views[0].scope.value;

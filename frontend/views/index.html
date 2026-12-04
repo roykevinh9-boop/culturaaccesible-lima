@@ -13,13 +13,38 @@
 <a class="skip-link" href="#catalogo">Saltar al catálogo</a>
 <header class="site-header"><div class="shell nav">
   <a class="brand" href="/" aria-label="CulturaAccesible Lima, inicio"><span class="brand-mark" aria-hidden="true">c<span>↗</span></span><span>Cultura<span class="brand-light">Accesible</span><small>LIMA · CULTURA PARA COMPARTIR</small></span></a>
-  <nav aria-label="Navegación principal"><a href="#catalogo">Explorar eventos</a><button type="button" class="nav-link" id="visit-button" aria-haspopup="dialog">Mi visita <span id="visit-count" class="visit-count">0</span></button><button type="button" class="nav-link" id="insights-button" aria-haspopup="dialog">Datos del catálogo</button><button type="button" class="nav-link" id="how-button">Cómo funciona</button><button type="button" class="help-button" id="access-button">Accesibilidad</button><button type="button" class="help-button" id="assistant-button"><span aria-hidden="true">✦</span> AccesI · chat</button><button type="button" class="help-button" id="account-button" aria-haspopup="dialog">Mi cuenta<span id="account-session-dot" class="account-session-dot" hidden aria-hidden="true"></span></button></nav>
+  <nav aria-label="Navegación principal">
+    <a class="nav-explore" href="#catalogo">Explorar eventos</a>
+    <button type="button" class="nav-link" id="visit-button" aria-haspopup="dialog">Mi visita <span id="visit-count" class="visit-count">0</span></button>
+    <button type="button" class="nav-link" id="account-button" aria-haspopup="dialog">Mi cuenta<span id="account-session-dot" class="account-session-dot" hidden aria-hidden="true"></span></button>
+    <details class="nav-help">
+      <summary>Ayuda y herramientas</summary>
+      <div class="nav-help-links">
+        <button type="button" class="nav-link" id="how-button" aria-haspopup="dialog">Cómo funciona</button>
+        <button type="button" class="nav-link" id="access-button" aria-haspopup="dialog">Ajustes de accesibilidad</button>
+        <button type="button" class="nav-link" id="assistant-button" aria-haspopup="dialog">Consultar a AccesI</button>
+        <button type="button" class="nav-link" id="insights-button" aria-haspopup="dialog">Datos del catálogo</button>
+      </div>
+    </details>
+  </nav>
 </div></header>
 <section class="reader-bar" aria-label="Escuchar el contenido"><div id="page-reader" class="shell"></div></section>
-<nav class="support-bar" aria-label="Filtrar por apoyos de accesibilidad">
-  <div class="support-bar-inner"><span class="support-bar-title">Apoyos para tu visita</span><div id="support-shortcuts" class="support-shortcuts" role="group" aria-label="Apoyos indispensables"></div><a class="support-bar-link" href="#catalogo">Ver eventos ↓</a></div>
-  <div class="support-bar-note"><span id="support-selection">Cargando apoyos…</span><span>Los apoyos elegidos se combinan · revisa cada ficha</span></div>
-</nav>
+<section class="support-bar" id="filtros-apoyo" aria-labelledby="support-title">
+  <div class="shell support-panel">
+    <div class="support-panel-heading">
+      <div>
+        <h2 id="support-title" tabindex="-1">Filtrar por apoyos</h2>
+        <p>Elige los apoyos que necesitas. Los resultados deben ofrecer todos los que marques.</p>
+      </div>
+      <button type="button" class="text-button" id="clear-supports" disabled>Quitar selección</button>
+    </div>
+    <div id="support-shortcuts" class="support-shortcuts" role="group" aria-label="Apoyos de accesibilidad"></div>
+    <div class="support-panel-footer">
+      <span id="support-selection">Cargando apoyos…</span>
+      <a class="support-bar-link" href="#catalogo">Ir al catálogo <span aria-hidden="true">↓</span></a>
+    </div>
+  </div>
+</section>
 <main>
 <section id="introduccion" class="hero" aria-labelledby="intro-title"><div class="shell hero-layout"><div class="hero-copy">
   <p class="eyebrow"><span class="little-line"></span> MÁS CULTURA. MENOS INCERTIDUMBRE.</p>
@@ -34,11 +59,12 @@
  <form id="search-form" class="filter-panel" role="search" aria-label="Buscar eventos culturales">
   <div class="search-row"><div class="field search-field"><label for="search">¿Qué te gustaría descubrir?</label><div class="search-box"><span aria-hidden="true">⌕</span><input id="search" name="q" type="search" maxlength="150" placeholder="Un evento, disciplina o recinto…" autocomplete="off"></div></div><button class="primary-button search-submit" type="submit">Buscar eventos <span aria-hidden="true">→</span></button></div>
  <div class="filter-row quick-filters"><div class="field"><label for="date">Fecha</label><select id="date" name="date"><option value="upcoming" selected>Próximas funciones</option><option value="all">Todas las fechas</option><option value="past">Fechas pasadas · archivo</option><option value="today">Hoy</option><option value="weekend">Este fin de semana</option><option value="month">Lo que queda del mes</option></select></div><div class="field"><label for="price">Precio</label><select id="price" name="price"><option value="all">Cualquier precio</option><option value="free">Ingreso gratuito</option><option value="paid">Con costo</option><option value="unknown">Precio por confirmar</option></select></div></div>
- <details id="advanced-filters" class="advanced-filters"><summary>Más filtros y apoyos <span id="advanced-count"></span></summary><div class="advanced-content"><div class="filter-row"><div class="field"><label for="district">Distrito</label><select id="district" name="district"><option value="">Todos los distritos</option></select></div><div class="field"><label for="category">Disciplina</label><select id="category" name="category"><option value="">Todas las disciplinas</option></select></div></div><fieldset class="supports-fieldset"><legend>¿Qué apoyos son indispensables para tu visita?</legend><p>Se mostrarán funciones con los apoyos elegidos en estado <strong>Disponible</strong>. Revisa en la ficha si corresponden al recinto o a la función.</p><div id="support-filters" class="support-filters"></div></fieldset><fieldset class="source-picker"><legend>¿Qué quieres explorar?</legend><label><input type="radio" name="source" value="official" checked> Cartelera cultural con fotos</label><label><input type="radio" name="source" value="demo"> Ejemplos del curso · ficticios</label></fieldset></div></details>
+ <details id="advanced-filters" class="advanced-filters"><summary>Más filtros <span id="advanced-count"></span></summary><div class="advanced-content"><div class="filter-row"><div class="field"><label for="district">Distrito</label><select id="district" name="district"><option value="">Todos los distritos</option></select></div><div class="field"><label for="category">Disciplina</label><select id="category" name="category"><option value="">Todas las disciplinas</option></select></div></div><fieldset class="source-picker"><legend>¿Qué quieres explorar?</legend><label><input type="radio" name="source" value="official" checked> Cartelera cultural con fotos</label><label><input type="radio" name="source" value="demo"> Ejemplos del curso · ficticios</label></fieldset></div></details>
+  <div id="support-filters" hidden></div>
   <div class="filter-footer"><span><span aria-hidden="true">ⓘ</span> Lo que falta verificar se muestra como «No confirmado».</span><button type="button" class="text-button" id="undo-filters" hidden>Deshacer limpieza</button><button type="button" class="text-button" id="clear-filters">Limpiar filtros <span aria-hidden="true">↺</span></button></div>
  </form>
  <div id="active-filter-panel" class="active-filter-panel" hidden><span>Filtros activos</span><div id="active-filters" class="active-filters" role="group" aria-label="Filtros activos; pulsa para quitar uno"></div></div>
- <div class="results-heading"><h3 id="results-title" tabindex="-1">Explora el catálogo</h3><p id="result-count" role="status" aria-live="polite" aria-atomic="true">Conectando con el catálogo…</p></div>
+ <div class="results-heading"><h3 id="results-title" tabindex="-1">Explora el catálogo</h3><div class="results-summary"><p id="result-count" role="status" aria-live="polite" aria-atomic="true">Conectando con el catálogo…</p><a href="#support-title" class="results-support-link">Cambiar apoyos</a></div></div>
  <div id="catalog-error" class="notice error catalog-error" role="alert" hidden><p id="catalog-error-message"></p><button type="button" class="secondary-button" id="retry-catalog">Volver a intentar</button></div>
  <div id="loading" class="loading" aria-hidden="true"><span></span><span></span><span></span></div>
  <div id="results" class="event-grid" aria-labelledby="results-title" aria-busy="true"></div>

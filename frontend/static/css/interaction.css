@@ -7,7 +7,6 @@
 #advanced-count { font-size:.8rem; font-weight:500; margin-left:8px; color:var(--muted); }
 .advanced-content { padding:4px 0 14px; }
 .advanced-content .source-picker { margin-top:18px; margin-bottom:0; }
-.advanced-content .supports-fieldset>p { font-size:.82rem; }
 .filter-footer { gap:12px; flex-wrap:wrap; }
 .filter-footer>span { flex:1 1 230px; }
 .filter-footer button { min-height:44px; }
@@ -23,7 +22,6 @@
 .term-help>summary { padding:12px 0; cursor:pointer; min-height:44px; font-weight:650; }
 .term-help>p { padding:8px 0; }
 summary:focus-visible,[tabindex="-1"]:focus-visible { outline:3px solid var(--focus); outline-offset:4px; }
-main :is(button,input,select,textarea,summary) { scroll-margin-top:185px; }
 .high-contrast .active-filter-panel,.high-contrast .active-filter { background:white; color:black; border:2px solid black; }
 .high-contrast .field-error { color:black; text-decoration:underline; }
 @media(max-width:600px) {

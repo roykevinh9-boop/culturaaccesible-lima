@@ -13,17 +13,16 @@ export class CatalogView {
   isSaved=()=>false;
   showResults(){
     const heading=$('results-title');
-    const barHeight=document.querySelector('.support-bar')?.getBoundingClientRect().height||0;
     const reduced=document.documentElement.classList.contains('reduce-motion')||window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     heading.focus({preventScroll:true});
-    window.scrollTo({top:Math.max(0,window.scrollY+heading.getBoundingClientRect().top-barHeight-24),behavior:reduced?'instant':'smooth'});
+    heading.scrollIntoView({block:'start',behavior:reduced?'instant':'smooth'});
   }
   metadata(meta){
     this.today=meta.today;
     $('catalog-date-note').textContent=meta.demo?'Ejemplos ficticios del curso. No representan eventos ni reservas reales.':`Última ampliación: ${meta.consulted_at?this.date(meta.consulted_at):'consulta la ficha'}. Cada ficha conserva sus fechas y fuentes de revisión.`;
     this.supportLabels=new Map(meta.supports.map(s=>[s.code,s.label]));
     for(const [id,values] of [['district',meta.districts],['category',meta.categories]]) {$(id).replaceChildren($(id).options[0]);for(const value of values){const option=element('option','',value);option.value=value;$(id).append(option);}}
-    $('support-filters').replaceChildren(...meta.supports.map(type=>{const label=element('label','support-chip');const input=element('input');input.type='checkbox';input.name='needs';input.value=type.code;label.append(input,element('span','',type.label));return label;}));
+    $('support-filters').replaceChildren(...meta.supports.map(type=>{const input=element('input');input.type='checkbox';input.name='needs';input.value=type.code;return input;}));
   }
   filters(){const data=new FormData($('search-form'));return {source:data.get('source'),q:data.get('q').trim(),date:data.get('date'),district:data.get('district'),category:data.get('category'),price:data.get('price'),needs:data.getAll('needs')};}
   setFilters(filters){
