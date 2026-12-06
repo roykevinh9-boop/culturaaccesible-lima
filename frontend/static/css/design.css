@@ -399,3 +399,6 @@ dialog::backdrop { background:#172b2799; backdrop-filter:none; }
 @media(min-width:900px) { .support-shortcuts { grid-template-columns:repeat(4,minmax(0,1fr)); } }
 .chat-result:not(.has-photo) { grid-template-columns:minmax(0,1fr); }
 .chat-result-actions button,.chat-result-actions a { background:var(--soft); color:var(--action); border-color:var(--line); }
+
+/* Reserve space for the hosting badge when it is injected below the chat. */
+body:has(#nl-badge-frame) #chat-launcher { bottom:72px; }
