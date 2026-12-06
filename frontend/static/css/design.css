@@ -395,3 +395,7 @@ dialog::backdrop { background:#172b2799; backdrop-filter:none; }
 .chat-result .chat-supports { color:var(--ink); }
 .access-size+.access-size { margin-top:12px; }
 @media(max-width:380px) { .support-shortcuts { grid-template-columns:1fr; } }
+
+@media(min-width:900px) { .support-shortcuts { grid-template-columns:repeat(4,minmax(0,1fr)); } }
+.chat-result:not(.has-photo) { grid-template-columns:minmax(0,1fr); }
+.chat-result-actions button,.chat-result-actions a { background:var(--soft); color:var(--action); border-color:var(--line); }

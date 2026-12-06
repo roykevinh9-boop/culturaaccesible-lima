@@ -61,11 +61,26 @@ export class ChatController {
   }
   result(item){
     const row=element('article','chat-result');
-    if(item.image_url){try{const url=new URL(item.image_url);if(url.protocol==='https:'){const img=element('img');img.src=url.href;img.alt=item.image_alt||`Afiche de ${item.title}`;img.loading='lazy';img.addEventListener('error',()=>img.hidden=true,{once:true});row.append(img);}}catch{}}
-    else{const mark=element('span','','✦');mark.setAttribute('aria-hidden','true');row.append(mark);}
+    if(item.image_url){
+      try{
+        const url=new URL(item.image_url);
+        if(url.protocol==='https:'){
+          const image=element('img');
+          image.alt=item.image_alt||item.title;
+          image.loading='lazy';
+          row.classList.add('has-photo');
+          image.addEventListener('error',()=>{
+            image.remove();
+            row.classList.remove('has-photo');
+          },{once:true});
+          image.src=url.href;
+          row.append(image);
+        }
+      }catch{}
+    }
     const body=element('div');body.append(element('h3','',item.title),element('p','',`${item.date} · ${item.time?item.time.slice(0,5):'Horario por confirmar'} · ${item.district}`),element('p','chat-price',this.view.price(item)));
     const supports=(item.conditions||[]).filter(condition=>condition.state==='DISPONIBLE');
-    if(supports.length)body.append(element('p','chat-supports',supports.map(condition=>condition.label||condition.code).join(' · ')));
+    if(supports.length)body.append(element('p','chat-supports',supports.map(condition=>condition.label||this.view.supportLabels?.get(condition.code)||condition.code).join(' · ')));
     const actions=element('div','chat-result-actions');const detail=element('button','','Ver ficha y apoyos');detail.type='button';detail.setAttribute('aria-label',`Ver ficha de ${item.title}, ${item.date}`);detail.addEventListener('click',()=>{const origin=dialogOrigin($('assistant-dialog'));$('assistant-dialog').close();this.view.onOpen(item.id,origin);});actions.append(detail);
     const official=this.view.link(item.official_url,'Fuente oficial');if(official&&!item.demo)actions.append(official);body.append(actions);row.append(body);return row;
   }
