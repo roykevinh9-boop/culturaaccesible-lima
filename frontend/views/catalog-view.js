@@ -70,7 +70,6 @@ export class CatalogView {
   }
   card(item){
     const card=element('article','event-card');
-    const [cls,symbol]=art[item.category]||['museo','◈'];
     const image=this.photo(item);if(item.demo)image.append(element('span','demo-tag','EJEMPLO FICTICIO'));
     const body=element('div','event-body');const meta=element('div','event-meta');meta.append(element('span','event-category',item.category),element('span','',`${formatDate(item.date)} · ${item.time?item.time.slice(0,5):'Horario por confirmar'}`));
     const title=element('h3','',item.title);const available=item.conditions.filter(c=>c.state==='DISPONIBLE');
@@ -79,7 +78,7 @@ export class CatalogView {
     body.append(meta,title);
     if(item.date<this.today)body.append(element('span','past-date','Fecha pasada · archivo del catálogo'));
     const actions=element('div','event-actions');actions.append(button,this.saveButton(item));
-    body.append(element('p','event-venue',`${item.district} · ${item.venue.replace(' · recinto ficticio','')}`),element('div','event-price',this.price(item)),element('p','event-summary',`${available.length} de ${item.conditions.length} condiciones documentadas como disponibles`),supports,actions);card.append(image,body);return card;
+    body.append(element('p','event-venue',`${item.district} · ${item.venue.replace(' · recinto ficticio','')}`),element('div','event-price',this.price(item)),element('p','event-summary',available.length?'Apoyos documentados':'Accesibilidad por confirmar'),supports,actions);card.append(image,body);return card;
   }
   detail(item,{estimate,report,share}){
     $('detail-category').textContent=`${item.category} · ${item.district}`;

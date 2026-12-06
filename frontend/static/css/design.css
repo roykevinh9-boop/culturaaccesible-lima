@@ -362,3 +362,36 @@ dialog::backdrop { background:#172b2799; backdrop-filter:none; }
   .results-heading p { text-align:left; }
   .insights-filters { grid-template-columns:1fr; }
 }
+
+/* Opciones de color y jerarquía del catálogo */
+:root[data-palette="blue-amber"] {
+  --ink:#192b43; --muted:#465978; --action:#164d89; --action-hover:#113662; --teal:#164d89;
+  --accent:#844014; --accent-soft:#fff0c2; --lime:#fff0c2; --soft:#edf4fc; --line:#bccbdb; --focus:#844014;
+}
+:root[data-palette="plum-mint"] {
+  --ink:#312439; --muted:#5b4d63; --action:#633176; --action-hover:#471e58; --teal:#633176;
+  --accent:#155d4b; --accent-soft:#d5f3e8; --lime:#d5f3e8; --soft:#f6edf8; --line:#d3c4d8; --focus:#155d4b;
+}
+:root[data-palette="mono"] {
+  --ink:#141414; --muted:#444; --action:#262626; --action-hover:#111; --teal:#262626;
+  --accent:#414141; --accent-soft:#ddd; --lime:#ddd; --soft:#efefef; --line:#aaa; --focus:#111;
+}
+:root[data-palette]:not([data-palette="standard"]):not(.high-contrast) .state {
+  background:var(--soft); color:var(--ink); border:1px solid var(--action);
+}
+:root[data-palette]:not([data-palette="standard"]):not(.high-contrast) .state.unknown { border-style:dashed; }
+:root[data-palette]:not([data-palette="standard"]):not(.high-contrast) .state.unavailable { border-style:double; }
+:root.high-contrast { --ink:#000; --muted:#151515; --paper:#fff; --action:#111; --action-hover:#292929; --soft:#fff; --line:#555; --focus:#000; }
+.catalog .support-bar { margin:0 0 18px; border:1px solid var(--line); border-radius:12px; background:var(--soft); }
+.catalog .support-panel { width:auto; padding:14px clamp(12px,3vw,24px) 4px; }
+.support-shortcuts { grid-template-columns:repeat(auto-fit,minmax(min(9.5rem,100%),1fr)); gap:10px; }
+.support-shortcut { min-height:58px; padding:11px; border-radius:8px; }
+.support-shortcut[aria-pressed="true"] { box-shadow:inset 0 0 0 1px var(--action); }
+.support-count { font-variant-numeric:tabular-nums; }
+.event-grid { display:grid; gap:14px; }
+.catalog .event-card { border:1px solid var(--line); border-radius:12px; padding:clamp(12px,2.4vw,24px); background:var(--white); }
+.event-summary { margin-bottom:4px; font-weight:650; }
+.event-card .event-photo { border-radius:8px; overflow:hidden; }
+.chat-result .chat-supports { color:var(--ink); }
+.access-size+.access-size { margin-top:12px; }
+@media(max-width:380px) { .support-shortcuts { grid-template-columns:1fr; } }

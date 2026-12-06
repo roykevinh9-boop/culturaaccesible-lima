@@ -1,7 +1,7 @@
 {
   "source": "https://culturaaccesible-lima-mvp1.dag126.chatgpt.site/",
-  "consulted_at": "2026-12-01",
-  "note": "Cartelera base del 17/10/2026 ampliada el 25/11/2026 con programación y accesibilidad de fuentes primarias. Cada función conserva su fecha de consulta; los ejemplos ficticios siguen separados.",
+  "consulted_at": "2026-12-06",
+  "note": "Cartelera actualizada el 06/12/2026 con programación oficial del GTN y el MALI. Las funciones pasadas siguen en el archivo.",
   "items": [
     {
       "external_id": "mali-activity-48539",
@@ -3418,151 +3418,151 @@
     {
       "external_id": "gtn-visita-gtn-accesible-4-2026-12-10",
       "title": "Visita GTN accesible",
-      "description": "Visita guiada al Gran Teatro Nacional",
-      "category": "Visita",
+      "description": "Recorrido por el teatro con interpretación en LSP. Ingreso para mayores de 18 años con inscripción confirmada y aforo limitado.",
+      "category": "Museo",
       "district": "San Borja",
       "venue": "Gran Teatro Nacional",
       "date": "2026-12-10",
-      "time": "17:00",
-      "official_price": null,
+      "time": "17:00:00",
+      "official_price": 0,
       "price_from": false,
       "official_url": "https://granteatronacional.pe/evento/visita-gtn-accesible-4",
-      "image_url": "https://granteatronacional.pe/sites/default/files/styles/370x305/public/ImagenesEvento/visitaGTN26marzo_1_4.jpg?itok=LW7xhjwW",
-      "image_alt": "Afiche oficial de Visita GTN accesible",
+      "image_url": null,
+      "image_alt": null,
       "image_credit": "Gran Teatro Nacional",
-      "consulted_at": "2026-12-01",
+      "consulted_at": "2026-12-06",
       "conditions": [
         {
           "code": "silla_ruedas",
           "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica espacios para silla de ruedas en el recinto; cupos para esta función por confirmar.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "lsp",
-          "state": "DISPONIBLE",
           "scope": "FUNCION",
-          "note": "El GTN confirma interpretación completa en Lengua de Señas Peruana durante la visita guiada.",
           "source_url": "https://granteatronacional.pe/evento/visita-gtn-accesible-4",
-          "reviewed_at": "2026-12-01"
-        },
-        {
-          "code": "subtitulos",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/visita-gtn-accesible-4",
-          "reviewed_at": "2026-10-17"
-        },
-        {
-          "code": "audiodescripcion",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/visita-gtn-accesible-4",
-          "reviewed_at": "2026-10-17"
-        },
-        {
-          "code": "tactil",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/visita-gtn-accesible-4",
-          "reviewed_at": "2026-10-17"
+          "note": "El organizador documenta acceso para personas usuarias de silla de ruedas. Consulta cupos y condiciones.",
+          "reviewed_at": "2026-12-06"
         },
         {
           "code": "sin_escalones",
           "state": "DISPONIBLE",
           "scope": "RECINTO",
-          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
           "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
-          "reviewed_at": "2026-11-25"
+          "note": "El recinto documenta rampas y ascensores. Confirma la ruta para tu visita.",
+          "reviewed_at": "2026-12-06"
         },
         {
           "code": "bano_adaptado",
           "state": "DISPONIBLE",
           "scope": "RECINTO",
-          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
           "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
-          "reviewed_at": "2026-11-25"
+          "note": "El recinto documenta baños adaptados. Consulta su ubicación.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "lsp",
+          "state": "DISPONIBLE",
+          "scope": "FUNCION",
+          "source_url": "https://granteatronacional.pe/evento/visita-gtn-accesible-4",
+          "note": "El organizador anuncia interpretación completa en Lengua de Señas Peruana durante la visita.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "subtitulos",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://granteatronacional.pe/evento/visita-gtn-accesible-4",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "audiodescripcion",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://granteatronacional.pe/evento/visita-gtn-accesible-4",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "tactil",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://granteatronacional.pe/evento/visita-gtn-accesible-4",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
         }
       ],
       "address": "Av. Javier Prado Este 2225, San Borja, Lima."
     },
     {
       "external_id": "gtn-orquesta-sinfonica-nacional-concierto-2-2026-12-11",
-      "title": "Orquesta Sinfónica Nacional: Concierto",
-      "description": "Actividad incluida en la programación oficial del Gran Teatro Nacional.",
+      "title": "Debussy: Concierto de aniversario",
+      "description": "Concierto de la Orquesta Sinfónica Nacional. Entradas a la venta en la ticketera. Los menores de 16 años deben ingresar con un adulto responsable.",
       "category": "Música",
       "district": "San Borja",
       "venue": "Gran Teatro Nacional",
       "date": "2026-12-11",
-      "time": null,
-      "official_price": null,
-      "price_from": false,
-      "official_url": "https://granteatronacional.pe/evento/orquesta-sinfonica-nacional-concierto-2",
-      "image_url": "https://granteatronacional.pe/sites/default/files/styles/370x305/public/ImagenesEvento/osn_20_1.jpg?itok=3dNlzw-U",
-      "image_alt": "Afiche oficial de Orquesta Sinfónica Nacional: Concierto",
+      "time": "20:00:00",
+      "official_price": 15,
+      "price_from": true,
+      "official_url": "https://granteatronacional.pe/evento/orquesta-sinfonica-nacional-debussy-concierto-de-aniversario",
+      "image_url": "https://granteatronacional.pe/sites/default/files/ImagenesEvento/debussy.jpg",
+      "image_alt": "Afiche de Debussy: Concierto de aniversario",
       "image_credit": "Gran Teatro Nacional",
-      "consulted_at": "2026-10-17",
+      "consulted_at": "2026-12-06",
       "conditions": [
         {
           "code": "silla_ruedas",
           "state": "DISPONIBLE",
-          "scope": "RECINTO",
-          "note": "El teatro publica espacios para silla de ruedas en el recinto; cupos para esta función por confirmar.",
-          "source_url": "https://granteatronacional.pe/preguntas-frecuentes",
-          "reviewed_at": "2026-09-23"
-        },
-        {
-          "code": "lsp",
-          "state": "NO_CONFIRMADO",
           "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/orquesta-sinfonica-nacional-concierto-2",
-          "reviewed_at": "2026-10-17"
-        },
-        {
-          "code": "subtitulos",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/orquesta-sinfonica-nacional-concierto-2",
-          "reviewed_at": "2026-10-17"
-        },
-        {
-          "code": "audiodescripcion",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/orquesta-sinfonica-nacional-concierto-2",
-          "reviewed_at": "2026-10-17"
-        },
-        {
-          "code": "tactil",
-          "state": "NO_CONFIRMADO",
-          "scope": "FUNCION",
-          "note": "La publicación de esta función no confirma este apoyo. Consulta con el organizador antes de asistir.",
-          "source_url": "https://granteatronacional.pe/evento/orquesta-sinfonica-nacional-concierto-2",
-          "reviewed_at": "2026-10-17"
+          "source_url": "https://granteatronacional.pe/evento/orquesta-sinfonica-nacional-debussy-concierto-de-aniversario",
+          "note": "El organizador documenta acceso para personas usuarias de silla de ruedas. Consulta cupos y condiciones.",
+          "reviewed_at": "2026-12-06"
         },
         {
           "code": "sin_escalones",
           "state": "DISPONIBLE",
           "scope": "RECINTO",
-          "note": "El GTN publica rampas externas e internas y ascensores. Confirma la ruta y la operación durante tu visita.",
           "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
-          "reviewed_at": "2026-11-25"
+          "note": "El recinto documenta rampas y ascensores. Confirma la ruta para tu visita.",
+          "reviewed_at": "2026-12-06"
         },
         {
           "code": "bano_adaptado",
           "state": "DISPONIBLE",
           "scope": "RECINTO",
-          "note": "El GTN publica baños adaptados como parte de su infraestructura. Confirma su ubicación y disponibilidad durante la función.",
           "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
-          "reviewed_at": "2026-11-25"
+          "note": "El recinto documenta baños adaptados. Consulta su ubicación.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "lsp",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://granteatronacional.pe/evento/orquesta-sinfonica-nacional-debussy-concierto-de-aniversario",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "subtitulos",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://granteatronacional.pe/evento/orquesta-sinfonica-nacional-debussy-concierto-de-aniversario",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "audiodescripcion",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://granteatronacional.pe/evento/orquesta-sinfonica-nacional-debussy-concierto-de-aniversario",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "tactil",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://granteatronacional.pe/evento/orquesta-sinfonica-nacional-debussy-concierto-de-aniversario",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
         }
       ],
       "address": "Av. Javier Prado Este 2225, San Borja, Lima."
@@ -4854,6 +4854,310 @@
         }
       ],
       "address": "Av. Javier Prado Este 2225, San Borja, Lima."
+    },
+    {
+      "external_id": "gtn-luz-navidad-dic12",
+      "title": "Luz de Navidad · Muchas Voces, un Perú",
+      "description": "Encuentro coral con elencos invitados y coros nacionales. Revisa en la página del teatro cómo obtener las entradas gratuitas.",
+      "category": "Música",
+      "venue": "Gran Teatro Nacional",
+      "district": "San Borja",
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima.",
+      "date": "2026-12-12",
+      "time": "12:00:00",
+      "official_price": 0,
+      "price_from": false,
+      "official_url": "https://granteatronacional.pe/evento/coro-nacional-del-peru-coro-nacional-de-ninos-del-peru-luz-de-navidad-edicion-xi-del",
+      "image_url": "https://granteatronacional.pe/sites/default/files/ImagenesEvento/luz-de-navidad.jpg",
+      "image_alt": "Afiche de Luz de Navidad · Muchas Voces, un Perú",
+      "image_credit": "Gran Teatro Nacional",
+      "consulted_at": "2026-12-06",
+      "conditions": [
+        {
+          "code": "silla_ruedas",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://granteatronacional.pe/evento/coro-nacional-del-peru-coro-nacional-de-ninos-del-peru-luz-de-navidad-edicion-xi-del",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "note": "El recinto documenta rampas y ascensores. Confirma la ruta para tu visita.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "note": "El recinto documenta baños adaptados. Consulta su ubicación.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "lsp",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://granteatronacional.pe/evento/coro-nacional-del-peru-coro-nacional-de-ninos-del-peru-luz-de-navidad-edicion-xi-del",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "subtitulos",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://granteatronacional.pe/evento/coro-nacional-del-peru-coro-nacional-de-ninos-del-peru-luz-de-navidad-edicion-xi-del",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "audiodescripcion",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://granteatronacional.pe/evento/coro-nacional-del-peru-coro-nacional-de-ninos-del-peru-luz-de-navidad-edicion-xi-del",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "tactil",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://granteatronacional.pe/evento/coro-nacional-del-peru-coro-nacional-de-ninos-del-peru-luz-de-navidad-edicion-xi-del",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "external_id": "gtn-luz-navidad-dic13",
+      "title": "Luz de Navidad · Muchas Voces, un Perú",
+      "description": "Encuentro coral con elencos invitados y coros nacionales. Revisa en la página del teatro cómo obtener las entradas gratuitas.",
+      "category": "Música",
+      "venue": "Gran Teatro Nacional",
+      "district": "San Borja",
+      "address": "Av. Javier Prado Este 2225, San Borja, Lima.",
+      "date": "2026-12-13",
+      "time": "12:00:00",
+      "official_price": 0,
+      "price_from": false,
+      "official_url": "https://granteatronacional.pe/evento/coro-nacional-del-peru-coro-nacional-de-ninos-del-peru-luz-de-navidad-edicion-xi-del",
+      "image_url": "https://granteatronacional.pe/sites/default/files/ImagenesEvento/luz-de-navidad.jpg",
+      "image_alt": "Afiche de Luz de Navidad · Muchas Voces, un Perú",
+      "image_credit": "Gran Teatro Nacional",
+      "consulted_at": "2026-12-06",
+      "conditions": [
+        {
+          "code": "silla_ruedas",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://granteatronacional.pe/evento/coro-nacional-del-peru-coro-nacional-de-ninos-del-peru-luz-de-navidad-edicion-xi-del",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "note": "El recinto documenta rampas y ascensores. Confirma la ruta para tu visita.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "DISPONIBLE",
+          "scope": "RECINTO",
+          "source_url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional",
+          "note": "El recinto documenta baños adaptados. Consulta su ubicación.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "lsp",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://granteatronacional.pe/evento/coro-nacional-del-peru-coro-nacional-de-ninos-del-peru-luz-de-navidad-edicion-xi-del",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "subtitulos",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://granteatronacional.pe/evento/coro-nacional-del-peru-coro-nacional-de-ninos-del-peru-luz-de-navidad-edicion-xi-del",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "audiodescripcion",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://granteatronacional.pe/evento/coro-nacional-del-peru-coro-nacional-de-ninos-del-peru-luz-de-navidad-edicion-xi-del",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "tactil",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://granteatronacional.pe/evento/coro-nacional-del-peru-coro-nacional-de-ninos-del-peru-luz-de-navidad-edicion-xi-del",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "external_id": "mali-retraton-dic13",
+      "title": "Retratón y visita a la colección del MALI",
+      "description": "Jornada de retratos con artistas y visita a las salas de la colección. Confirma horario, cupos y apoyos con el museo.",
+      "category": "Museo",
+      "venue": "Museo de Arte de Lima",
+      "district": "Cercado de Lima",
+      "address": "Av. 9 de diciembre 125, Parque de la Exposición.",
+      "date": "2026-12-13",
+      "time": null,
+      "official_price": null,
+      "price_from": false,
+      "official_url": "https://mali.pe/es/activity/mali-en-familia-edicion-diciembre/",
+      "image_url": null,
+      "image_alt": null,
+      "image_credit": "Museo de Arte de Lima",
+      "consulted_at": "2026-12-06",
+      "conditions": [
+        {
+          "code": "silla_ruedas",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://mali.pe/es/activity/mali-en-familia-edicion-diciembre/",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://mali.pe/es/activity/mali-en-familia-edicion-diciembre/",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://mali.pe/es/activity/mali-en-familia-edicion-diciembre/",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "lsp",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://mali.pe/es/activity/mali-en-familia-edicion-diciembre/",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "subtitulos",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://mali.pe/es/activity/mali-en-familia-edicion-diciembre/",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "audiodescripcion",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://mali.pe/es/activity/mali-en-familia-edicion-diciembre/",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "tactil",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://mali.pe/es/activity/mali-en-familia-edicion-diciembre/",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "external_id": "mali-pintura-barro-dic19",
+      "title": "Visita y taller de pintura con barro · MALI",
+      "description": "Visita a la exposición Réplica de Sandra Gamarra Heshiki y taller con barro. Revisa inscripción y horario con el museo.",
+      "category": "Museo",
+      "venue": "Museo de Arte de Lima",
+      "district": "Cercado de Lima",
+      "address": "Av. 9 de diciembre 125, Parque de la Exposición.",
+      "date": "2026-12-19",
+      "time": null,
+      "official_price": null,
+      "price_from": false,
+      "official_url": "https://mali.pe/es/activity/mali-en-familia-edicion-diciembre/",
+      "image_url": null,
+      "image_alt": null,
+      "image_credit": "Museo de Arte de Lima",
+      "consulted_at": "2026-12-06",
+      "conditions": [
+        {
+          "code": "silla_ruedas",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://mali.pe/es/activity/mali-en-familia-edicion-diciembre/",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "sin_escalones",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://mali.pe/es/activity/mali-en-familia-edicion-diciembre/",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "bano_adaptado",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://mali.pe/es/activity/mali-en-familia-edicion-diciembre/",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "lsp",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://mali.pe/es/activity/mali-en-familia-edicion-diciembre/",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "subtitulos",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://mali.pe/es/activity/mali-en-familia-edicion-diciembre/",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "audiodescripcion",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://mali.pe/es/activity/mali-en-familia-edicion-diciembre/",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "code": "tactil",
+          "state": "NO_CONFIRMADO",
+          "scope": "FUNCION",
+          "source_url": "https://mali.pe/es/activity/mali-en-familia-edicion-diciembre/",
+          "note": "La publicación de esta función no confirma este apoyo. Consulta al organizador.",
+          "reviewed_at": "2026-12-06"
+        }
+      ]
     }
   ]
 }
