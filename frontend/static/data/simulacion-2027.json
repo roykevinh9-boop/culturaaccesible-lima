@@ -1,9 +1,9 @@
 {
   "year": 2027,
-  "annualPrice": 299,
+  "annualPrice": 450,
   "costs": {
-    "Infraestructura": 360,
-    "Tiempo del equipo": 600
+    "Infraestructura": 800,
+    "Tiempo del equipo": 1000
   },
   "months": [
     [],
@@ -41,5 +41,6 @@
       "Lima Centro",
       "Lima Sur"
     ]
-  ]
+  ],
+  "teamHoursPerMonth": 4
 }

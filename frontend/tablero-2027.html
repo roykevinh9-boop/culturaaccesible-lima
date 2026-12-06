@@ -29,21 +29,22 @@ svg{width:100%;height:auto;display:block} table{border-collapse:collapse;width:1
 </div>
 <div class="metrics" id="metrics" aria-live="polite"></div>
 <p class="decision" id="decision"></p>
+<p id="annual-plan"></p>
 <div class="panels">
   <article><h2>Suscripciones por zona</h2><p class="chart-unit">Distribución de contratos del periodo</p><div id="pie"></div></article>
   <article><h2>Histograma de ventas mensuales</h2><p class="chart-unit">X: suscripciones nuevas por mes. Y: cantidad de meses.</p><div id="hist"></div></article>
   <article><h2>Cobros y costos acumulados</h2><p class="chart-unit">X: meses del periodo. Y: soles acumulados.</p><div id="line"></div><small>● Cobros proyectados &nbsp; ■ Costos proyectados</small></article>
   <article><h2>Ranking por zona</h2><p class="chart-unit">Ordenado por suscripciones de mayor a menor. Los empates comparten posición.</p><table><thead><tr><th scope="col">Puesto</th><th scope="col">Zona</th><th scope="col">Suscripciones</th><th scope="col">Cobros</th></tr></thead><tbody id="ranking"></tbody></table></article>
 </div>
-<p><small>Escenario de piloto. La tarifa anual se cobra al alta. La bolsa para infraestructura es un supuesto de gasto, no una factura. El tiempo del equipo se valora aparte con 4 h/mes a S/ 12,50. El saldo descuenta ambos costos y se expresa antes de impuestos.</small></p>
+<p><small>Escenario de piloto. La tarifa anual se cobra al alta. La bolsa para infraestructura es un supuesto de gasto, no una factura. El tiempo del equipo se valora aparte con 4 h/mes a aproximadamente S/ 20,83 por hora. El saldo descuenta ambos costos y se expresa antes de impuestos.</small></p>
 </main>
 <script type="module">
 const input = {
   "year": 2027,
-  "annualPrice": 299,
+  "annualPrice": 450,
   "costs": {
-    "Infraestructura": 360,
-    "Tiempo del equipo": 600
+    "Infraestructura": 800,
+    "Tiempo del equipo": 1000
   },
   "months": [
     [],
@@ -81,14 +82,17 @@ const input = {
       "Lima Centro",
       "Lima Sur"
     ]
-  ]
+  ],
+  "teamHoursPerMonth": 4
 };
 const names=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
 const zoneNames=['Lima Centro','Lima Este','Lima Norte','Lima Sur'];
 const shades=['#175a50','#244e77','#b97033','#838650'];
 const annualCost=Object.values(input.costs).reduce((a,b)=>a+b,0);
 const $$=id=>document.getElementById(id);
-const fmt=n=>'S/ '+new Intl.NumberFormat('es-PE',{maximumFractionDigits:0}).format(n);
+const fmt=n=>(n<0?'−':'')+'S/ '+new Intl.NumberFormat('es-PE',{maximumFractionDigits:0}).format(Math.abs(n));
+const annualThreshold=Math.ceil(annualCost/input.annualPrice);
+$$('annual-plan').textContent='Plan para empresas e instituciones: '+fmt(input.annualPrice)+' al año. Equilibrio anual: '+annualThreshold+' contratos. Meta anual: '+input.months.flat().length+' contratos.';
 for (const id of ['start','end']) names.forEach((name,i)=>$$(id).append(new Option(name+' 2027',i)));
 $$('end').value='11';
 function draw(inner,label) {
@@ -108,7 +112,7 @@ function render(changed) {
   const cost=cashCost+timeCost;
   const threshold=Math.ceil(cost/input.annualPrice);
   const ranking=zoneNames.map((zone,i)=>({zone,i,count:all.filter(name=>name===zone).length})).sort((a,b)=>b.count-a.count||a.zone.localeCompare(b.zone,'es'));
-  const metrics=[['Suscripciones',all.length],['Cobros',fmt(revenue)],['Infraestructura',fmt(cashCost)],['Tiempo del equipo',fmt(timeCost)],['Costos totales',fmt(cost)],['Saldo antes de impuestos',fmt(revenue-cost)],['Equilibrio',threshold+' contratos']];
+  const metrics=[['Suscripciones',all.length],['Cobros',fmt(revenue)],['Infraestructura',fmt(cashCost)],['Tiempo del equipo',fmt(timeCost)],['Costos totales',fmt(cost)],['Saldo antes de impuestos',fmt(revenue-cost)],['Umbral del periodo',threshold+' contratos']];
   $$('metrics').innerHTML=metrics.map(([label,value])=>'<div class="metric"><span>'+label+'</span><strong>'+value+'</strong></div>').join('');
   const missing=Math.max(threshold-all.length,0);
   $$('decision').textContent=missing
