@@ -26,7 +26,7 @@ export async function startHeroCarousel(model,openEvent) {
     if (seen.has(title)) return false;
     seen.add(title);
     return true;
-  }).slice(0, 8);
+  }).slice(0, 10);
   if (!featured.length) return;
 
   const slides = featured.map((item, position) => {
