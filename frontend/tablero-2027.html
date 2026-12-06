@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CulturaAccesible Lima · Simulación 2027</title>
+<style>
+:root{font:16px/1.5 system-ui,sans-serif;color:#142c33;background:#f1f5f2;--green:#175a50;--blue:#244e77;--gold:#b97033;--line:#cadbd4}
+*{box-sizing:border-box} body{margin:0} main{width:min(1140px,calc(100% - 32px));margin:28px auto 56px}
+header{border-bottom:2px solid var(--green);margin-bottom:18px;padding-bottom:14px} h1{font-size:clamp(1.9rem,5vw,3rem);line-height:1.05;margin:.35em 0} h2{font-size:1.05rem;margin:0 0 12px} p{margin:.4em 0 1em} a{color:var(--green)}
+.filters{display:flex;flex-wrap:wrap;align-items:end;gap:12px;margin:19px 0}.filters label{font-weight:650;font-size:.9rem}.filters select{display:block;margin-top:4px;padding:8px;background:white;min-height:44px;border:1px solid #678077;border-radius:5px;color:inherit}
+:focus-visible{outline:3px solid #9e480b;outline-offset:3px}.metrics,.panels{display:grid;gap:12px}.metrics{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-bottom:14px}.panels{grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr))}
+article,.metric{background:white;border:1px solid var(--line);padding:16px;border-radius:9px;min-width:0}.metric strong{display:block;color:var(--green);font-size:1.55rem;line-height:1.2}.metric span,small{font-size:.86rem;color:#3f5754}
+svg{width:100%;height:auto;display:block} table{border-collapse:collapse;width:100%;font-size:.88rem} th,td{padding:8px 5px;border-bottom:1px solid var(--line);text-align:left} td:nth-last-child(-n+2),th:nth-last-child(-n+2){text-align:right}
+.legend{list-style:none;padding:0;margin:0}.legend li{padding:.3em 0}.swatch{display:inline-block;width:.8em;height:.8em;border-radius:2px;margin-right:6px;border:1px solid #344}
+#pie{display:grid;grid-template-columns:minmax(100px,1fr) minmax(125px,1.1fr);align-items:center;gap:10px}.chart-unit{font-size:.82rem;color:#3f5754}.decision{border-left:4px solid var(--green);padding-left:12px;margin:18px 0}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <a href="https://culturaaccesible.netlify.app/">CulturaAccesible Lima</a>
+  <h1>Tablero de proyección 2027</h1>
+  <p>Simulación académica de suscripciones institucionales. El público consulta la cartelera gratis.</p>
+</header>
+<div class="filters" aria-label="Periodo de la simulación">
+  <label>Mes inicial <select id="start"></select></label>
+  <label>Mes final <select id="end"></select></label>
+</div>
+<div class="metrics" id="metrics" aria-live="polite"></div>
+<p class="decision" id="decision"></p>
+<div class="panels">
+  <article><h2>Suscripciones por zona</h2><p class="chart-unit">Distribución de contratos del periodo</p><div id="pie"></div></article>
+  <article><h2>Histograma de ventas mensuales</h2><p class="chart-unit">X: suscripciones nuevas por mes. Y: cantidad de meses.</p><div id="hist"></div></article>
+  <article><h2>Cobros y costos acumulados</h2><p class="chart-unit">X: meses del periodo. Y: soles acumulados.</p><div id="line"></div><small>● Cobros proyectados &nbsp; ■ Costos proyectados</small></article>
+  <article><h2>Ranking por zona</h2><p class="chart-unit">Ordenado por suscripciones de mayor a menor. Los empates comparten posición.</p><table><thead><tr><th scope="col">Puesto</th><th scope="col">Zona</th><th scope="col">Suscripciones</th><th scope="col">Cobros</th></tr></thead><tbody id="ranking"></tbody></table></article>
+</div>
+<p><small>El escenario supone S/ 948 por contrato anual, cobrado al alta. Los costos son fijos para esta simulación y se distribuyen por mes. El saldo representa cobros menos costos del periodo. El plan premium es una propuesta de negocio.</small></p>
+</main>
+<script type="module">
+const input = {
+  "year": 2027,
+  "annualPrice": 948,
+  "costs": {
+    "Equipo humano": 7920,
+    "Alojamiento y operación": 1080,
+    "Dominio y herramientas": 600
+  },
+  "months": [
+    [],
+    [
+      "Lima Centro"
+    ],
+    [
+      "Lima Este"
+    ],
+    [
+      "Lima Sur"
+    ],
+    [
+      "Lima Norte"
+    ],
+    [
+      "Lima Centro"
+    ],
+    [
+      "Lima Este"
+    ],
+    [
+      "Lima Sur"
+    ],
+    [
+      "Lima Centro"
+    ],
+    [
+      "Lima Este"
+    ],
+    [
+      "Lima Norte"
+    ],
+    [
+      "Lima Centro",
+      "Lima Sur"
+    ]
+  ]
+};
+const names=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+const zoneNames=['Lima Centro','Lima Este','Lima Norte','Lima Sur'];
+const shades=['#175a50','#244e77','#b97033','#838650'];
+const annualCost=Object.values(input.costs).reduce((a,b)=>a+b,0);
+const $$=id=>document.getElementById(id);
+const fmt=n=>'S/ '+new Intl.NumberFormat('es-PE',{maximumFractionDigits:0}).format(n);
+for (const id of ['start','end']) names.forEach((name,i)=>$$(id).append(new Option(name+' 2027',i)));
+$$('end').value='11';
+function draw(inner,label) {
+  return '<svg viewBox="0 0 400 206" role="img" aria-label="'+label+'">'+inner+'</svg>';
+}
+function render(changed) {
+  let start=Number($$('start').value), end=Number($$('end').value);
+  if (start>end) {
+    if(changed==='start'){end=start;$$('end').value=end;}
+    else{start=end;$$('start').value=start;}
+  }
+  const months=input.months.slice(start,end+1);
+  const all=months.flat();
+  const revenue=all.length*input.annualPrice;
+  const cost=annualCost/12*months.length;
+  const threshold=Math.ceil(cost/input.annualPrice);
+  const ranking=zoneNames.map((zone,i)=>({zone,i,count:all.filter(name=>name===zone).length})).sort((a,b)=>b.count-a.count||a.zone.localeCompare(b.zone,'es'));
+  const metrics=[['Suscripciones',all.length],['Cobros',fmt(revenue)],['Costos',fmt(cost)],['Saldo',fmt(revenue-cost)],['Equilibrio',threshold+' contratos']];
+  $$('metrics').innerHTML=metrics.map(([label,value])=>'<div class="metric"><span>'+label+'</span><strong>'+value+'</strong></div>').join('');
+  const missing=Math.max(threshold-all.length,0);
+  $$('decision').textContent=missing
+    ? (missing===1?'Falta 1 contrato':'Faltan '+missing+' contratos')+' para cubrir los costos del periodo. Usa el ranking para enfocar la búsqueda de organizaciones.'
+    : 'El escenario cubre los costos del periodo. Usa el ranking para identificar zonas donde ampliar la prospección.';
+  let offset=0;
+  const slices=ranking.map(({count,i})=>{
+    const size=all.length?100*count/all.length:0;
+    const stroke='<circle cx="200" cy="103" r="73" fill="none" stroke="'+shades[i]+'" stroke-width="45" pathLength="100" stroke-dasharray="'+size+' '+(100-size)+'" stroke-dashoffset="'+(-offset)+'" transform="rotate(-90 200 103)"/>';
+    offset+=size;
+    return size?stroke:'';
+  }).join('');
+  $$('pie').innerHTML=draw('<circle cx="200" cy="103" r="73" fill="none" stroke="#e4ebe7" stroke-width="45"/>'+slices+'<text x="200" y="111" text-anchor="middle" font-size="32" fill="#142c33">'+all.length+'</text>','Distribución de suscripciones, detalle por zona en la leyenda')+
+    '<ul class="legend">'+ranking.map(({zone,i,count})=>'<li><span class="swatch" style="background:'+shades[i]+'"></span>'+zone+' · '+count+'</li>').join('')+'</ul>';
+  const histogram=[0,1,2].map(size=>months.filter(month=>month.length===size).length);
+  const peak=Math.max(1,...histogram);
+  const axis='<path d="M45 22V170H382" fill="none" stroke="#66837b"/>';
+  $$('hist').innerHTML=draw(axis+histogram.map((count,i)=>{
+    const height=130*count/peak,x=62+105*i,y=170-height;
+    return '<rect x="'+x+'" y="'+y+'" width="105" height="'+height+'" fill="#175a50" stroke="white"/><text x="'+(x+52)+'" y="'+(y-7)+'" text-anchor="middle">'+count+'</text><text x="'+(x+52)+'" y="190" text-anchor="middle">'+i+'</text>';
+  }).join(''),'Frecuencia de meses por número de contratos: '+histogram.join(', '));
+  const running=months.map((_,i)=>months.slice(0,i+1).flat().length*input.annualPrice);
+  const spend=months.map((_,i)=>annualCost/12*(i+1));
+  const maximum=Math.max(1,...running,...spend);
+  const px=i=>51+(i+1)*327/months.length,py=n=>170-n*130/maximum;
+  const series=(values,color,square)=>'<polyline points="'+values.map((value,i)=>px(i)+','+py(value)).join(' ')+'" fill="none" stroke="'+color+'" stroke-width="3"/>'+values.map((value,i)=>square?'<rect x="'+(px(i)-3)+'" y="'+(py(value)-3)+'" width="6" height="6" fill="'+color+'"/>':'<circle cx="'+px(i)+'" cy="'+py(value)+'" r="3.5" fill="'+color+'"/>').join('');
+  const grid=[0,.5,1].map(f=>'<line x1="48" x2="382" y1="'+py(maximum*f)+'" y2="'+py(maximum*f)+'" stroke="#d4ded9"/><text x="40" y="'+(py(maximum*f)+4)+'" text-anchor="end" font-size="10">'+Math.round(maximum*f)+'</text>').join('');
+  $$('line').innerHTML=draw(axis+grid+series(running,'#175a50',false)+series(spend,'#b97033',true)+months.map((_,i)=>'<text x="'+px(i)+'" y="192" text-anchor="middle" font-size="10">'+names[start+i]+'</text>').join(''),'Al cierre: cobros '+fmt(revenue)+', costos '+fmt(cost));
+  $$('ranking').innerHTML=ranking.map(({zone,count})=>'<tr><td>'+(1+ranking.filter(row=>row.count>count).length)+'</td><td>'+zone+'</td><td>'+count+'</td><td>'+fmt(count*input.annualPrice)+'</td></tr>').join('');
+}
+for(const id of ['start','end']) $$(id).addEventListener('change',()=>render(id));
+render();
+</script>
+</body></html>

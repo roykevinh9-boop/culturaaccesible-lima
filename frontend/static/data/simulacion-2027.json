@@ -1,0 +1,46 @@
+{
+  "year": 2027,
+  "annualPrice": 948,
+  "costs": {
+    "Equipo humano": 7920,
+    "Alojamiento y operación": 1080,
+    "Dominio y herramientas": 600
+  },
+  "months": [
+    [],
+    [
+      "Lima Centro"
+    ],
+    [
+      "Lima Este"
+    ],
+    [
+      "Lima Sur"
+    ],
+    [
+      "Lima Norte"
+    ],
+    [
+      "Lima Centro"
+    ],
+    [
+      "Lima Este"
+    ],
+    [
+      "Lima Sur"
+    ],
+    [
+      "Lima Centro"
+    ],
+    [
+      "Lima Este"
+    ],
+    [
+      "Lima Norte"
+    ],
+    [
+      "Lima Centro",
+      "Lima Sur"
+    ]
+  ]
+}
