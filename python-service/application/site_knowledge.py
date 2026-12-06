@@ -78,9 +78,9 @@ FAQ = [
  (r'\b(alcance|recinto|funcion)\b.*\b(diferencia|significa|garantiza)\b|diferencia.*(recinto|funcion)',
   'Un apoyo del recinto describe su infraestructura, por ejemplo rampas o baños adaptados. Un apoyo de la función corresponde a una fecha o sesión concreta. LSP, subtítulos, audiodescripción y material táctil deben estar documentados para esa función; un servicio general del recinto no garantiza que estén presentes en cualquier espectáculo.'),
  (r'(no hay|no aparece|no encuentro|vaci[oa]|sin resultados).*(apoyo|lsp|subtitulo|audiodescripcion|evento|filtro)',
-  'Los filtros solo muestran apoyos documentados como disponibles y se combinan entre sí. Si eliges varios, una función debe cumplirlos todos. La cifra junto a cada apoyo indica los resultados al combinarlo con tu búsqueda. Si no hay coincidencias, la página sugiere quitar un apoyo cuando eso permite encontrar funciones. También puedes consultar Todas las fechas o el Archivo: al abrir la página se muestran las funciones de hoy en adelante. La ausencia de resultados no demuestra que el apoyo no exista fuera de la cartelera.'),
+  'Los filtros solo muestran apoyos documentados como disponibles y se combinan entre sí. Si eliges varios, una función debe cumplirlos todos. La cifra junto a cada apoyo indica los resultados al combinarlo con tu búsqueda. Si no hay coincidencias, la página sugiere quitar un apoyo cuando eso permite encontrar funciones. También puedes consultar Todas las fechas o el Archivo: al abrir la página se muestran todas las fechas. La ausencia de resultados no demuestra que el apoyo no exista fuera de la cartelera.'),
  (r'\b(archivo|eventos pasados|fechas pasadas|proximos eventos|eventos proximos)\b',
-  'El filtro de fecha abre en Próximas funciones, que incluye hoy y las fechas posteriores. Para consultar registros anteriores elige Fechas pasadas · archivo, o Todas las fechas para ver ambos grupos. Las fichas del archivo conservan sus fuentes, pero no representan funciones próximas ni entradas disponibles.'),
+  'El catálogo abre en Todas las fechas y presenta primero las funciones por venir. Elige Próximas funciones para ver desde hoy en adelante, o Fechas pasadas · archivo para consultar registros anteriores. Las fichas del archivo conservan sus fuentes, pero no representan funciones próximas ni entradas disponibles.'),
  (r'\b(ejemplos|ficticios|simulados|datos reales|son reales|fuentes|evidencia|actualizad|actualizan)\b',
   'La cartelera cultural incluye enlaces del organizador y una fecha de consulta por ficha. Los ejemplos del curso se muestran por separado y están marcados como ficticios. La información no se actualiza en tiempo real: consulta cambios y disponibilidad en la fuente oficial. No marcamos un apoyo como disponible solo porque aparezca en otro evento del mismo recinto.'),
  (r'\b(comprar|reservar|pagar|boleto|boleteria|cancelar.*entrada|reembolso|descuento|cupos)\b',
@@ -98,7 +98,7 @@ FAQ = [
  (r'\b(sin internet|conexion|no carga|no funciona|no responde|servidor)\b',
   'Para usar esta versión debe estar encendida la aplicación en la computadora. El catálogo local puede seguir disponible sin consultar sitios externos, pero las fotografías, fuentes y voces Camila o Alex necesitan conexión. Si falla una consulta, usa Volver a intentar; el chat no reemplaza los filtros ni las fichas.'),
  (r'\b(buscar|filtro|filtrar)\b.*\b(como|funciona|uso)\b|como.*(buscar|filtrar)|limpiar filtros|deshacer limpieza',
-  'Escribe un nombre o recinto y combina fecha, precio, distrito, disciplina y apoyos. La barra superior permite seleccionar apoyos sin perderlos al desplazarte. Los apoyos seleccionados se exigen juntos. Puedes quitar una etiqueta, usar Limpiar filtros o recuperar la selección con Deshacer limpieza.'),
+  'Escribe un nombre o recinto y combina fecha, precio, distrito, disciplina y apoyos. En Apoyos de accesibilidad puedes seleccionar las condiciones que necesitas. Los apoyos seleccionados se exigen juntos. Puedes quitar una etiqueta, usar Limpiar filtros o recuperar la selección con Deshacer limpieza.'),
 ]
 
 DEFINITIONS = {

@@ -34,41 +34,45 @@
   <p class="eyebrow"><span class="little-line"></span> MÁS CULTURA. MENOS INCERTIDUMBRE.</p>
   <h1 id="intro-title">La cultura también<br>es <em>para ti.</em></h1>
   <p class="hero-description">Encuentra teatro, museos y arte en Lima. Revisa los apoyos de cada función y elige tu próximo plan con más información.</p>
-  <a class="primary-button" href="#catalogo">Encuentra tu próximo plan <span aria-hidden="true">↗</span></a>
+  <a class="primary-button" href="#catalogo">Explorar la cartelera <span aria-hidden="true">↗</span></a>
   <div class="hero-footnote"><span aria-hidden="true">◎</span> Información clara, decisiones más autónomas.</div>
 </div><figure class="hero-photo"><img src="https://mali.pe/es/wp-content/uploads/2026/10/WhatsApp-Image-2026-09-28-at-5.11.10-PM-4-e1791582365478.jpeg" alt="Imagen oficial de El camino de Nora. Demostración-espectáculo de Roberta Carreri" fetchpriority="high"><figcaption>DEL CATÁLOGO · El camino de Nora. Demostración-espectáculo de Roberta Carreri<small>Imagen: MALI</small></figcaption></figure></div></section>
 <div class="demo-strip"><div class="shell"><strong>CARTELERA CON FUENTES</strong><span id="catalog-date-note">Cada ficha muestra sus fechas y fuentes. Consulta cambios con el organizador.</span></div></div>
 <section id="catalogo" class="catalog shell" tabindex="-1" aria-labelledby="catalog-title">
- <div class="section-heading"><div><p class="eyebrow">TU PRÓXIMA EXPERIENCIA</p><h2 id="catalog-title">Encuentra un plan a tu medida</h2></div><span class="catalog-note">Abierto para explorar.<br>Sin crear una cuenta.</span></div>
-<section class="support-bar" id="filtros-apoyo" aria-labelledby="support-title">
-  <div class="shell support-panel">
-    <div class="support-panel-heading">
-      <div>
-        <h2 id="support-title" tabindex="-1">Filtrar por apoyos</h2>
-        <p>Elige los apoyos que necesitas. Puedes combinar varios. Cada resultado debe ofrecer todos los apoyos marcados.</p>
-      </div>
-      <button type="button" class="text-button" id="clear-supports" disabled>Quitar selección</button>
-    </div>
-    <div id="support-shortcuts" class="support-shortcuts" role="group" aria-label="Apoyos de accesibilidad"></div>
-    <div class="support-panel-footer">
-      <span id="support-selection">Cargando apoyos…</span>
-      <a class="support-bar-link" href="#results-title">Ver resultados <span aria-hidden="true">↓</span></a>
-    </div>
-  </div>
-</section>
+ <div class="section-heading catalog-heading">
+  <h2 id="catalog-title">Explora la cartelera</h2>
+  <p>Busca por fecha, precio o los apoyos que necesitas para tu visita.</p>
+ </div>
  <form id="search-form" class="filter-panel" role="search" aria-label="Buscar eventos culturales">
+  <div class="catalog-search-controls">
   <div class="search-row"><div class="field search-field"><label for="search">¿Qué te gustaría descubrir?</label><div class="search-box"><span aria-hidden="true">⌕</span><input id="search" name="q" type="search" maxlength="150" placeholder="Un evento, disciplina o recinto…" autocomplete="off"></div></div><button class="primary-button search-submit" type="submit">Buscar eventos <span aria-hidden="true">→</span></button></div>
- <div class="filter-row quick-filters"><div class="field"><label for="date">Fecha</label><select id="date" name="date"><option value="upcoming" selected>Próximas funciones</option><option value="all">Todas las fechas</option><option value="past">Fechas pasadas · archivo</option><option value="today">Hoy</option><option value="weekend">Este fin de semana</option><option value="month">Lo que queda del mes</option></select></div><div class="field"><label for="price">Precio</label><select id="price" name="price"><option value="all">Cualquier precio</option><option value="free">Ingreso gratuito</option><option value="paid">Con costo</option><option value="unknown">Precio por confirmar</option></select></div></div>
+ <div class="filter-row quick-filters"><div class="field"><label for="date">Fecha</label><select id="date" name="date"><option value="all" selected>Todas las fechas</option><option value="upcoming">Próximas funciones</option><option value="past">Fechas pasadas · archivo</option><option value="today">Hoy</option><option value="weekend">Este fin de semana</option><option value="month">Lo que queda del mes</option></select></div><div class="field"><label for="price">Precio</label><select id="price" name="price"><option value="all">Cualquier precio</option><option value="free">Ingreso gratuito</option><option value="paid">Con costo</option><option value="unknown">Precio por confirmar</option></select></div></div>
+  </div>
  <details id="advanced-filters" class="advanced-filters"><summary>Más filtros <span id="advanced-count"></span></summary><div class="advanced-content"><div class="filter-row"><div class="field"><label for="district">Distrito</label><select id="district" name="district"><option value="">Todos los distritos</option></select></div><div class="field"><label for="category">Disciplina</label><select id="category" name="category"><option value="">Todas las disciplinas</option></select></div></div><fieldset class="source-picker"><legend>¿Qué quieres explorar?</legend><label><input type="radio" name="source" value="official" checked> Cartelera cultural con fotos</label><label><input type="radio" name="source" value="demo"> Ejemplos del curso · ficticios</label></fieldset></div></details>
   <div id="support-filters" hidden></div>
   <div class="filter-footer"><span><span aria-hidden="true">ⓘ</span> Lo que falta verificar se muestra como «No confirmado».</span><button type="button" class="text-button" id="undo-filters" hidden>Deshacer limpieza</button><button type="button" class="text-button" id="clear-filters">Limpiar filtros <span aria-hidden="true">↺</span></button></div>
  </form>
+ <div class="catalog-workspace">
+  <details class="support-bar" id="filtros-apoyo" open>
+   <summary id="support-title">Apoyos de accesibilidad</summary>
+   <div class="support-panel">
+    <p>Si marcas varios apoyos, cada resultado debe ofrecerlos todos.</p>
+    <div id="support-shortcuts" class="support-shortcuts" role="group" aria-label="Filtrar por apoyos"></div>
+    <div class="support-panel-footer">
+     <span id="support-selection">Cargando apoyos…</span>
+     <button type="button" class="text-button" id="clear-supports" disabled>Quitar selección</button>
+    </div>
+   </div>
+  </details>
+  <div class="catalog-results">
  <div id="active-filter-panel" class="active-filter-panel" hidden><span>Filtros activos</span><div id="active-filters" class="active-filters" role="group" aria-label="Filtros activos; pulsa para quitar uno"></div></div>
- <div class="results-heading"><h3 id="results-title" tabindex="-1">Explora el catálogo</h3><div class="results-summary"><p id="result-count" role="status" aria-live="polite" aria-atomic="true">Conectando con el catálogo…</p><a href="#support-title" class="results-support-link">Cambiar apoyos</a></div></div>
+ <div class="results-heading"><h3 id="results-title" tabindex="-1">Resultados del catálogo</h3><div class="results-summary"><p id="result-count" role="status" aria-live="polite" aria-atomic="true">Conectando con el catálogo…</p><a href="#support-title" class="results-support-link">Cambiar apoyos</a></div></div>
  <div id="catalog-error" class="notice error catalog-error" role="alert" hidden><p id="catalog-error-message"></p><button type="button" class="secondary-button" id="retry-catalog">Volver a intentar</button></div>
  <div id="loading" class="loading" aria-hidden="true"><span></span><span></span><span></span></div>
  <div id="results" class="event-grid" aria-labelledby="results-title" aria-busy="true"></div>
  <div id="empty" class="empty-state" hidden><span aria-hidden="true">⌕</span><h3>Tu próximo plan todavía no aparece</h3><p id="empty-message">Prueba otra fecha o cambia los apoyos seleccionados.</p><div id="empty-suggestions" class="empty-suggestions"></div><button type="button" class="primary-button" id="empty-clear">Restablecer búsqueda</button></div>
+  </div>
+ </div>
 </section>
 <section id="estados" class="trust-section" aria-labelledby="states-title"><div class="shell trust-layout"><div><p class="eyebrow">TRES ESTADOS. INFORMACIÓN MÁS CLARA.</p><h2 id="states-title">Conocer las condiciones<br>también es parte del plan.</h2></div><div class="trust-states"><div><span class="state available">Disponible</span><p>Hay una declaración respaldada para el alcance indicado.</p></div><div><span class="state unavailable">No disponible</span><p>Una fuente indica expresamente que el apoyo no está disponible.</p></div><div><span class="state unknown">No confirmado</span><p>Falta información suficiente o hace falta revisarla nuevamente.</p></div></div></div></section>
 </main>
@@ -115,7 +119,7 @@
   <div class="planning-top"><div><p class="eyebrow">EXPLORA LOS DATOS</p><h2 id="insights-title" tabindex="-1">Datos del catálogo</h2></div><button type="button" class="icon-button" id="close-insights" aria-label="Cerrar datos del catálogo">×</button></div>
   <p id="insights-description">Consulta las funciones y condiciones de tu búsqueda. Los cambios de este panel también actualizan los filtros del catálogo.</p>
   <form id="insights-form" class="insights-filters" aria-label="Filtrar datos del catálogo">
-    <div class="field"><label for="insights-date">Fecha</label><select id="insights-date"><option value="upcoming" selected>Próximas funciones</option><option value="all">Todas las fechas</option><option value="past">Fechas pasadas · archivo</option><option value="today">Hoy</option><option value="weekend">Este fin de semana</option><option value="month">Lo que queda del mes</option></select></div>
+    <div class="field"><label for="insights-date">Fecha</label><select id="insights-date"><option value="all" selected>Todas las fechas</option><option value="upcoming">Próximas funciones</option><option value="past">Fechas pasadas · archivo</option><option value="today">Hoy</option><option value="weekend">Este fin de semana</option><option value="month">Lo que queda del mes</option></select></div>
     <div class="field"><label for="insights-price">Precio</label><select id="insights-price"><option value="all">Cualquier precio</option><option value="free">Ingreso gratuito</option><option value="paid">Con costo</option><option value="unknown">Precio por confirmar</option></select></div>
     <div class="field"><label for="insights-district">Distrito</label><select id="insights-district"><option value="">Todos los distritos</option></select></div>
     <div class="field"><label for="insights-category">Disciplina</label><select id="insights-category"><option value="">Todas las disciplinas</option></select></div>

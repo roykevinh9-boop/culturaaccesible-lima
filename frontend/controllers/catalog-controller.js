@@ -25,6 +25,14 @@ export class CatalogController {
     this.planning.start(()=>this.search());
     let storage;try{storage=window.sessionStorage;}catch{}
     this.supportPreferences=new SupportPreferences(storage);this.supportBar=new SupportBarView();
+    const supportPanel=$('filtros-apoyo');
+    supportPanel.open=window.matchMedia('(min-width: 1000px)').matches;
+    document.querySelector('.results-support-link').addEventListener('click',event=>{
+      event.preventDefault();
+      supportPanel.open=true;
+      $('support-title').focus();
+      $('support-title').scrollIntoView({block:'nearest'});
+    });
     this.view.onOpen=(id,button)=>{this.origin=button;location.hash=`funcion=${id}`;};
     $('search-form').addEventListener('submit',event=>{event.preventDefault();clearTimeout(this.timer);this.search();});
     $('search-form').addEventListener('change',event=>{
@@ -53,7 +61,7 @@ export class CatalogController {
   }
   clear(){
     clearTimeout(this.timer);const previous=this.view.filters();
-    if(previous.q||previous.district||previous.category||previous.needs.length||previous.date!=='upcoming'||previous.price!=='all'){
+    if(previous.q||previous.district||previous.category||previous.needs.length||previous.date!=='all'||previous.price!=='all'){
       this.undoFilters=structuredClone(previous);this.view.undoAvailable(true);
     }
     this.view.setFilters({source:previous.source});this.search();$('search').focus();
@@ -69,7 +77,7 @@ export class CatalogController {
     this.supportBar.selected(this.view.filters().needs);
   }
   async loadSource(){
-    const filters=this.view.filters();if(filters.source==='demo'&&filters.date==='upcoming'){filters.date='all';this.view.setFilters(filters);}const number=this.sourceNumber=(this.sourceNumber||0)+1;
+    const filters=this.view.filters();const number=this.sourceNumber=(this.sourceNumber||0)+1;
     this.metadata=null;this.abort?.abort();this.metadataAbort?.abort();this.metadataAbort=new AbortController();
     this.requestNumber++;this.view.loading(true);this.planning.loading(filters);
     try{

@@ -45,7 +45,7 @@ export class CatalogView {
     }
     for(const code of filters.needs)add('needs',code,this.supportLabels.get(code)||code);
     $('active-filters').replaceChildren(...buttons);$('active-filter-panel').hidden=!buttons.length;
-    const advanced=Number(Boolean(filters.district))+Number(Boolean(filters.category))+filters.needs.length;
+    const advanced=Number(Boolean(filters.district))+Number(Boolean(filters.category));
     $('advanced-count').textContent=[advanced?`${advanced} ${advanced===1?'activo':'activos'}`:'',filters.source==='demo'?'Ejemplos ficticios':''].filter(Boolean).join(' · ');
   }
   loading(value){
