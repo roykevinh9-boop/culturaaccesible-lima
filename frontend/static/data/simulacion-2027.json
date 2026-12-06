@@ -1,6 +1,6 @@
 {
   "year": 2027,
-  "annualPrice": 600,
+  "annualPrice": 2000,
   "costs": {
     "Infraestructura": 800,
     "Equipo de trabajo": 1000,
@@ -45,5 +45,6 @@
       "Lima Sur"
     ]
   ],
-  "teamHoursPerMonth": 4
+  "teamHoursPerMonth": 4,
+  "personalPremiumPrice": 45
 }

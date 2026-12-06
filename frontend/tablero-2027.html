@@ -23,7 +23,7 @@ svg{width:100%;height:auto;display:block} table{border-collapse:collapse;width:1
 <header>
   <a href="https://culturaaccesible.netlify.app/">CulturaAccesible Lima</a>
   <h1>Tablero de proyección 2027</h1>
-  <p>Simulación académica de suscripciones institucionales. La cartelera es gratuita. El plan personal con alertas está propuesto y queda fuera de la proyección.</p>
+  <p>Simulación académica de suscripciones institucionales. La cartelera es gratuita. La proyección considera únicamente el plan Business.</p>
 </header>
 <div class="filters" aria-label="Periodo de la simulación">
   <label>Mes inicial <select id="start"></select></label>
@@ -45,7 +45,7 @@ svg{width:100%;height:auto;display:block} table{border-collapse:collapse;width:1
 <script type="module">
 const input = {
   "year": 2027,
-  "annualPrice": 600,
+  "annualPrice": 2000,
   "costs": {
     "Infraestructura": 800,
     "Equipo de trabajo": 1000,
@@ -90,7 +90,8 @@ const input = {
       "Lima Sur"
     ]
   ],
-  "teamHoursPerMonth": 4
+  "teamHoursPerMonth": 4,
+  "personalPremiumPrice": 45
 };
 const names=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
 const zoneNames=['Lima Centro','Lima Este','Lima Norte','Lima Sur'];
@@ -101,7 +102,10 @@ const fmt=n=>(n<0?'−':'')+'S/ '+new Intl.NumberFormat('es-PE',{maximumFraction
 const annualThreshold=Math.ceil(annualCost/input.annualPrice);
 $$('budget').innerHTML=Object.entries(input.costs).map(([label,value])=>'<li><span>'+label+'</span><strong>'+fmt(value)+'</strong></li>').join('');
 
-$$('annual-plan').textContent='Plan para empresas e instituciones: '+fmt(input.annualPrice)+' al año. Equilibrio anual: '+annualThreshold+' contratos. Meta anual: '+input.months.flat().length+' contratos.';
+$$('annual-plan').textContent='Business para empresas e instituciones: '+fmt(input.annualPrice)+' al año. Equilibrio anual: '+annualThreshold+' contratos. Meta anual: '+input.months.flat().length+' contratos.';
+const personalPlan=document.createElement('p');
+personalPlan.textContent='Premium personal propuesto: '+fmt(input.personalPremiumPrice)+'. Incluye reserva anticipada, promociones y prioridad para elegir asientos, según el organizador.';
+$$('annual-plan').after(personalPlan);
 for (const id of ['start','end']) names.forEach((name,i)=>$$(id).append(new Option(name+' 2027',i)));
 $$('end').value='11';
 function draw(inner,label) {
