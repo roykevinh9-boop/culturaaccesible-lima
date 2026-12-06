@@ -3,7 +3,10 @@
   "annualPrice": 450,
   "costs": {
     "Infraestructura": 800,
-    "Tiempo del equipo": 1000
+    "Equipo de trabajo": 1000,
+    "Marketing y publicidad": 400,
+    "Mantenimiento y actualizaciones": 500,
+    "Gastos imprevistos": 300
   },
   "months": [
     [],
