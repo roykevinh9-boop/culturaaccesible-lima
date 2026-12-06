@@ -35,16 +35,15 @@ svg{width:100%;height:auto;display:block} table{border-collapse:collapse;width:1
   <article><h2>Cobros y costos acumulados</h2><p class="chart-unit">X: meses del periodo. Y: soles acumulados.</p><div id="line"></div><small>● Cobros proyectados &nbsp; ■ Costos proyectados</small></article>
   <article><h2>Ranking por zona</h2><p class="chart-unit">Ordenado por suscripciones de mayor a menor. Los empates comparten posición.</p><table><thead><tr><th scope="col">Puesto</th><th scope="col">Zona</th><th scope="col">Suscripciones</th><th scope="col">Cobros</th></tr></thead><tbody id="ranking"></tbody></table></article>
 </div>
-<p><small>El escenario supone S/ 948 por contrato anual, cobrado al alta. Los costos son fijos para esta simulación y se distribuyen por mes. El saldo representa cobros menos costos del periodo. El plan premium es una propuesta de negocio.</small></p>
+<p><small>Escenario de piloto. La tarifa anual se cobra al alta. La bolsa para infraestructura es un supuesto de gasto, no una factura. El tiempo del equipo se valora aparte con 4 h/mes a S/ 12,50. El saldo descuenta ambos costos y se expresa antes de impuestos.</small></p>
 </main>
 <script type="module">
 const input = {
   "year": 2027,
-  "annualPrice": 948,
+  "annualPrice": 299,
   "costs": {
-    "Equipo humano": 7920,
-    "Alojamiento y operación": 1080,
-    "Dominio y herramientas": 600
+    "Infraestructura": 360,
+    "Tiempo del equipo": 600
   },
   "months": [
     [],
@@ -104,10 +103,12 @@ function render(changed) {
   const months=input.months.slice(start,end+1);
   const all=months.flat();
   const revenue=all.length*input.annualPrice;
-  const cost=annualCost/12*months.length;
+  const cashCost=input.costs.Infraestructura/12*months.length;
+  const timeCost=input.costs['Tiempo del equipo']/12*months.length;
+  const cost=cashCost+timeCost;
   const threshold=Math.ceil(cost/input.annualPrice);
   const ranking=zoneNames.map((zone,i)=>({zone,i,count:all.filter(name=>name===zone).length})).sort((a,b)=>b.count-a.count||a.zone.localeCompare(b.zone,'es'));
-  const metrics=[['Suscripciones',all.length],['Cobros',fmt(revenue)],['Costos',fmt(cost)],['Saldo',fmt(revenue-cost)],['Equilibrio',threshold+' contratos']];
+  const metrics=[['Suscripciones',all.length],['Cobros',fmt(revenue)],['Infraestructura',fmt(cashCost)],['Tiempo del equipo',fmt(timeCost)],['Costos totales',fmt(cost)],['Saldo antes de impuestos',fmt(revenue-cost)],['Equilibrio',threshold+' contratos']];
   $$('metrics').innerHTML=metrics.map(([label,value])=>'<div class="metric"><span>'+label+'</span><strong>'+value+'</strong></div>').join('');
   const missing=Math.max(threshold-all.length,0);
   $$('decision').textContent=missing
