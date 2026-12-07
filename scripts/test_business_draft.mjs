@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {BusinessDraft,validateDraft,draftText} from '../frontend/models/business-draft.js';
+const valid={organization:'Museo de prueba',title:'Visita de prueba',date:'2026-12-10',source:'https://example.org/actividad',supports:'Interpretación por confirmar; consultar la fuente.'};
+assert.equal(validateDraft(valid),null);
+assert.equal(validateDraft({...valid,date:'2026-02-30'}).field,'date');
+assert.equal(validateDraft({...valid,source:'javascript:alert(1)'}).field,'source');
+assert.equal(validateDraft({...valid,source:'https://usuario:clave@example.org/'}).field,'source');
+assert.equal(validateDraft({...valid,title:'   '}).field,'title');
+const memory=new Map();const storage={getItem:key=>memory.get(key),setItem:(key,value)=>memory.set(key,value),removeItem:key=>memory.delete(key)};
+const model=new BusinessDraft(storage);model.save(valid);assert.deepEqual(model.load(),valid);
+const copy=new BusinessDraft(storage);assert.equal(copy.load().title,valid.title);
+copy.clear();assert.equal(model.load().title,'');
+storage.setItem('cal-business-draft-v1','{corrupto');assert.equal(model.load().title,'');
+storage.setItem('cal-business-draft-v1','null');assert.equal(model.load().title,'');
+assert.equal(new BusinessDraft().load().title,'');
+assert.throws(()=>new BusinessDraft().save(valid));
+assert.match(draftText(valid),/No publicado/);assert.match(draftText(valid),/por confirmar/);
+console.log('Borrador: validación, enlaces seguros, recuperación y descarga comprobados.');

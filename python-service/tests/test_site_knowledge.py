@@ -31,6 +31,22 @@ def test_site_questions_are_answered_without_searching_unrelated_events(message,
     assert expected.casefold() in result['reply'].casefold()
     assert not result['items']
 
+@pytest.mark.parametrize('message', ['¿Cuánto cuesta Premium?', '¿Qué suscripciones hay?', '¿Cuáles son los planes disponibles?'])
+def test_proposed_plans_do_not_claim_active_billing(message):
+    result=reply(message,{},ITEMS,TODAY)
+    assert '45 al mes' in result['reply']
+    assert '2.000 al año' in result['reply']
+    assert 'no se activan ni se cobran' in result['reply']
+    assert not result['items']
+
+@pytest.mark.parametrize('message', ['¿Qué incluye Business?', 'Soy una organización', 'Quiero publicar una actividad'])
+def test_business_draft_is_not_a_published_event_or_access_to_personal_data(message):
+    result=reply(message,{},ITEMS,TODAY)
+    assert 'borrador' in result['reply']
+    assert 'no se publica automáticamente' in result['reply']
+    assert 'no hay acceso a datos personales' in result['reply']
+    assert not result['items']
+
 def test_named_event_answer_keeps_the_invitation_requirement():
     result=reply('¿Qué apoyos tiene Kayara?',{},ITEMS,TODAY)
     assert result['items'][0]['id']==90

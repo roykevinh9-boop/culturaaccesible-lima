@@ -7,7 +7,7 @@
   <title>CulturaAccesible Lima · Encuentra tu próximo plan</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23112f35'/%3E%3Cpath d='M44 20a17 17 0 1 0 0 24' fill='none' stroke='%23d4ef85' stroke-width='7'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="/static/css/styles.css">
-  <link rel="stylesheet" href="/static/css/theme.css"><link rel="stylesheet" href="/static/css/interaction.css"><link rel="stylesheet" href="/static/css/planning.css"><link rel="stylesheet" href="/static/css/design.css"><script type="module" src="/static/js/app.js"></script>
+  <link rel="stylesheet" href="/static/css/theme.css"><link rel="stylesheet" href="/static/css/interaction.css"><link rel="stylesheet" href="/static/css/planning.css"><link rel="stylesheet" href="/static/css/design.css"><link rel="stylesheet" href="/static/css/membership.css"><script type="module" src="/static/js/app.js"></script>
 </head>
 <body>
 <a class="skip-link" href="#catalogo">Saltar al catálogo</a>
@@ -15,6 +15,8 @@
   <a class="brand" href="/" aria-label="CulturaAccesible Lima, inicio"><span class="brand-mark" aria-hidden="true">c<span>↗</span></span><span>Cultura<span class="brand-light">Accesible</span><small>LIMA · CULTURA PARA COMPARTIR</small></span></a>
   <nav aria-label="Navegación principal">
     <a class="nav-explore" href="#catalogo">Explorar eventos</a>
+    <a class="nav-link" href="#organizaciones">Para organizaciones</a>
+    <a class="nav-link" href="#planes">Planes</a>
     <button type="button" class="nav-link" id="visit-button" aria-haspopup="dialog">Mi visita <span id="visit-count" class="visit-count">0</span></button>
     <button type="button" class="nav-link" id="account-button" aria-haspopup="dialog">Mi cuenta<span id="account-session-dot" class="account-session-dot" hidden aria-hidden="true"></span></button>
     <details class="nav-help">
@@ -52,6 +54,10 @@
   </div>
 </section>
 </div></section>
+<section class="audience-section shell" aria-label="Elige cómo participar">
+  <a class="audience-link" href="#catalogo"><span class="audience-symbol" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="13" cy="13" r="7"/><path d="m18 18 8 8M10 13h6M13 10v6"/></svg></span><span><strong>Quiero encontrar un evento</strong><small>Explora, revisa los apoyos y guarda tu visita.</small></span><span class="audience-arrow" aria-hidden="true">↗</span></a>
+  <a class="audience-link" href="#organizaciones"><span class="audience-symbol" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 27h22M8 27V10l8-5 8 5v17M13 27v-7h6v7M11 12h3m4 0h3m-10 4h3m4 0h3"/></svg></span><span><strong>Represento a una organización</strong><small>Conoce Business y prepara la ficha de tu actividad.</small></span><span class="audience-arrow" aria-hidden="true">↗</span></a>
+</section>
 <div class="demo-strip"><div class="shell"><strong>CARTELERA CON FUENTES</strong><span id="catalog-date-note">Cada ficha muestra sus fechas y fuentes. Consulta cambios con el organizador.</span></div></div>
 <section id="catalogo" class="catalog shell" tabindex="-1" aria-labelledby="catalog-title">
  <div class="section-heading catalog-heading">
@@ -89,9 +95,34 @@
   </div>
  </div>
 </section>
+<section id="planes" class="membership-section shell" aria-labelledby="plans-title">
+  <div class="membership-heading"><div><p class="eyebrow">PARA QUIENES DISFRUTAN LA CULTURA</p><h2 id="plans-title">Explorar es gratis.<br>Elige cómo acompañar tu visita.</h2></div><p>La información de accesibilidad y las herramientas de lectura están abiertas para todas las personas.</p></div>
+  <div class="personal-plans">
+    <article class="membership-plan"><p class="plan-kind">FREEMIUM · DISPONIBLE</p><h3>Gratis</h3><p class="plan-price">S/ 0 <span>sin suscripción</span></p><p>Lo esencial para encontrar un plan con información clara.</p><ul class="plan-list"><li>Catálogo y filtros por apoyos.</li><li>Fichas con sus fuentes y fechas.</li><li>AccesI, lectura en voz alta y ajustes visuales.</li><li>Mi visita y guardados en tu cuenta.</li></ul><a class="secondary-button" href="#catalogo">Explorar gratis <span aria-hidden="true">↗</span></a></article>
+    <article class="membership-plan premium-plan"><p class="plan-kind">PREMIUM · PROPUESTA</p><h3>Para tus próximas salidas</h3><p class="plan-price">S/ 45 <span>al mes</span></p><p>Beneficios adicionales que se coordinarían con los recintos participantes.</p><ul class="plan-list"><li>Acceso anticipado a reservas participantes.</li><li>Promociones en actividades seleccionadas.</li><li>Prioridad para elegir localidades disponibles.</li><li>Información de beneficios por evento y organizador.</li></ul><button type="button" class="primary-button" id="premium-button" aria-haspopup="dialog">Conocer Premium <span aria-hidden="true">↗</span></button></article>
+  </div>
+  <p class="membership-note">Premium y Business son planes propuestos. En esta versión no se contratan suscripciones ni se realizan cobros. Las entradas y la disponibilidad se confirman con cada organizador.</p>
+</section>
+<section id="organizaciones" class="business-section" aria-labelledby="business-title"><div class="shell business-layout">
+  <div class="business-copy"><p class="eyebrow">PARA TEATROS, MUSEOS Y ESPACIOS CULTURALES</p><h2 id="business-title">Tu programación,<br>más cerca de su público.</h2><p>Presenta tus actividades y documenta los apoyos que realmente ofreces. Una ficha clara ayuda a las personas a decidir antes de salir.</p><div class="business-price"><strong>Business</strong><span>S/ 2.000 <small>al año · propuesta</small></span></div><button type="button" class="primary-button" id="business-button" aria-haspopup="dialog">Preparar una ficha <span aria-hidden="true">↗</span></button><p class="business-caption">Puedes preparar y descargar un borrador. Su publicación y el acceso de organizaciones requieren revisión del equipo.</p></div>
+  <div class="business-benefits"><h3>Qué contempla Business</h3><ol><li><span aria-hidden="true">01</span><div><h4>Una cartelera al día</h4><p>Gestión de actividades, fuentes, fechas y promociones para tu espacio.</p></div></li><li><span aria-hidden="true">02</span><div><h4>Apoyos bien explicados</h4><p>Información por función, condiciones de uso y evidencia para revisarla.</p></div></li><li><span aria-hidden="true">03</span><div><h4>Decisiones con información</h4><p>Indicadores agrupados de interés y preferencias, sin acceso a datos personales de visitantes.</p></div></li><li><span aria-hidden="true">04</span><div><h4>Acompañamiento del equipo</h4><p>Actualizaciones y asistencia para mantener las fichas y sus condiciones.</p></div></li></ol><p class="business-benefit-note">Estos servicios forman parte de la propuesta comercial; el panel de gestión y sus indicadores todavía no están habilitados.</p></div>
+</div></section>
 <section id="estados" class="trust-section" aria-labelledby="states-title"><div class="shell trust-layout"><div><p class="eyebrow">TRES ESTADOS. INFORMACIÓN MÁS CLARA.</p><h2 id="states-title">Conocer las condiciones<br>también es parte del plan.</h2></div><div class="trust-states"><div><span class="state available">Disponible</span><p>Hay una declaración respaldada para el alcance indicado.</p></div><div><span class="state unavailable">No disponible</span><p>Una fuente indica expresamente que el apoyo no está disponible.</p></div><div><span class="state unknown">No confirmado</span><p>Falta información suficiente o hace falta revisarla nuevamente.</p></div></div></div></section>
 </main>
-<footer class="site-footer"><div class="shell footer-layout"><a class="brand footer-brand" href="/">CulturaAccesible <span>Lima</span></a><p>Proyecto académico · Diseño de Productos y Servicios<br>Consulta fuentes y condiciones antes de asistir.</p><a href="#catalogo">Volver a explorar ↑</a></div></footer>
+<footer class="site-footer"><div class="shell footer-layout"><a class="brand footer-brand" href="/">CulturaAccesible <span>Lima</span></a><p>Proyecto académico · Diseño de Productos y Servicios<br>Consulta fuentes y condiciones antes de asistir.</p><div class="footer-membership"><a href="#planes">Planes para personas</a><a href="#organizaciones">Organizaciones · Business</a><a href="#catalogo">Volver a explorar ↑</a></div></div></footer>
+
+<dialog id="premium-dialog" class="membership-dialog" aria-labelledby="premium-title" aria-describedby="premium-description">
+  <div class="membership-dialog-top"><p class="eyebrow">PREMIUM · PROPUESTA</p><button type="button" class="icon-button" data-close-membership aria-label="Cerrar información de Premium">×</button></div><h2 id="premium-title" tabindex="-1">Un extra para tus salidas</h2><p class="plan-price">S/ 45 <span>al mes</span></p><p id="premium-description">La propuesta suma beneficios de los organizadores participantes. El catálogo, las fuentes y los apoyos de accesibilidad siguen abiertos a todas las personas.</p><ul class="plan-list"><li>Reservas anticipadas en funciones adheridas.</li><li>Promociones y prioridad en localidades habilitadas.</li><li>Condiciones visibles para cada beneficio.</li></ul><p class="notice">Todavía no se activa ni se cobra este plan. Los cupos, las localidades y cualquier apoyo adicional dependen del recinto; no están garantizados por la suscripción.</p><button type="button" class="secondary-button" data-close-membership>Seguir explorando</button>
+</dialog>
+<dialog id="business-dialog" class="membership-dialog business-dialog" aria-labelledby="business-draft-title" aria-describedby="business-draft-description">
+  <div class="membership-dialog-top"><p class="eyebrow">ORGANIZACIONES · BORRADOR</p><button type="button" class="icon-button" data-close-membership aria-label="Cerrar borrador de actividad">×</button></div><h2 id="business-draft-title" tabindex="-1">Prepara tu actividad</h2><p id="business-draft-description">Reúne los datos de la función para revisarlos con el equipo. Este borrador se guarda solo en este navegador; no se envía ni se publica en el catálogo.</p>
+  <form id="business-draft-form" class="business-form" novalidate>
+    <div class="business-form-grid"><div class="field"><label for="business-organization">Organización o recinto</label><input id="business-organization" name="organization" maxlength="120" required autocomplete="organization"></div><div class="field"><label for="business-event">Nombre de la actividad</label><input id="business-event" name="title" maxlength="160" required></div><div class="field"><label for="business-date">Fecha de la función</label><input id="business-date" name="date" type="date" required></div><div class="field"><label for="business-source">Fuente oficial de la actividad</label><input id="business-source" name="source" type="url" maxlength="500" placeholder="https://…" required></div></div>
+    <div class="field"><label for="business-supports">Apoyos y condiciones de esta función</label><textarea id="business-supports" name="supports" maxlength="1200" rows="3" placeholder="Indica qué apoyo existe, su alcance y dónde se puede verificar." required></textarea></div><p class="account-hint">Describe solo apoyos documentados. Si falta confirmación, indícalo expresamente.</p>
+    <p id="business-draft-error" class="field-error" role="alert" hidden></p><p id="business-draft-status" class="business-draft-status" role="status" aria-live="polite"></p>
+    <div class="business-form-actions"><button type="submit" class="primary-button">Guardar borrador</button><button type="button" class="secondary-button" id="business-download">Descargar ficha</button></div><button type="button" class="text-button" id="business-clear">Borrar borrador de este navegador</button>
+  </form>
+</dialog>
 
 <dialog id="account-dialog" class="account-dialog small-dialog" aria-labelledby="account-title" aria-describedby="account-description">
   <button type="button" class="icon-button dialog-close" id="close-account" aria-label="Cerrar mi cuenta">×</button>

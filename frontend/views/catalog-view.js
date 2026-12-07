@@ -94,7 +94,8 @@ export class CatalogView {
     }
     intro.append(facts,element('p','detail-description',item.description));
     const heroActions=element('div','detail-main-actions');
-    const official=this.link(item.official_url,'Ver evento y entradas');
+    const past=item.date<this.today;
+    const official=this.link(item.official_url,past?'Ver fuente del evento':'Ver evento y entradas');
     if(official){official.className='primary-button official-link';heroActions.append(official);}
     heroActions.append(this.saveButton(item));intro.append(heroActions);hero.append(intro);root.append(hero);
     root.append(element('p','detail-source-note',item.demo?'Ejemplo ficticio del curso. No existe una reserva real.':`Consulta de esta ficha: ${item.consulted_at?this.date(item.consulted_at):'fecha no informada'}. Confirma cambios y disponibilidad con el organizador.`));
@@ -132,6 +133,14 @@ export class CatalogView {
       if(!['Miraflores','Cercado de Lima'].includes(item.district)){pricing.append(element('p','notice','Este distrito no está cubierto por el modelo académico. Puedes seguir revisando la ficha.'));}
       else {const form=element('form','estimate-form');const label=element('label','','Mes de referencia');const select=element('select');select.setAttribute('aria-label','Mes de referencia para estimar precio');const months=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];months.forEach((month,index)=>{const o=element('option','',month);o.value=index+1;select.append(o);});select.value=Number(item.date.slice(5,7));label.append(select);const button=element('button','secondary-button','Consultar precio orientativo');button.type='submit';const output=element('div');output.setAttribute('role','status');output.setAttribute('aria-live','polite');form.append(label,button);form.addEventListener('submit',async event=>{event.preventDefault();button.disabled=true;output.replaceChildren(element('p','','Consultando la estimación…'));try{const value=await estimate({category:item.category,district:item.district,month:Number(select.value)});const result=element('div','price-result');result.append(element('strong','',money.format(value.estimated_price)),element('p','',`Clasificación independiente: ${value.predicted_range}`),element('p','',value.message),element('small','',`Modelo: ${value.model}. El rango es una clase estimada, no un intervalo de confianza.`));if(value.models_disagree)result.append(element('p','notice','Los dos modelos discrepan en el umbral de S/ 40. Esta demostración no permite confirmar tu presupuesto; consulta el precio oficial.'));output.replaceChildren(result);}catch(error){output.replaceChildren(element('p','notice error',error.message));}finally{button.disabled=false;}});pricing.append(form,output);}
     }root.append(pricing);
+    if(!item.demo&&!past){
+      const entry=element('section','entry-route');
+      entry.append(element('h3','','Tu entrada, con el organizador'),element('p','',item.official_price===0?'Aunque el ingreso sea gratuito, puede requerir inscripción o invitación. Confirma el acceso en la fuente oficial.':'Revisa las condiciones y continúa en la fuente oficial para consultar entradas o reservas. El organizador confirma el cupo y cualquier pago.'));
+      const access=this.link(item.official_url,'Consultar acceso y disponibilidad');
+      if(access){access.className='secondary-button';entry.append(access);}else entry.append(element('p','','Esta ficha todavía no tiene un enlace oficial para gestionar el acceso.'));
+      entry.append(element('p','','Guardar en Mi visita conserva la información; no confirma una reserva.'));
+      root.append(entry);
+    }
     const actionSection=element('section','detail-section');actionSection.append(element('h3','','Comparte el plan, conserva la información'));const actions=element('div','detail-actions');const copy=element('button','secondary-button','Copiar enlace de esta ficha');copy.type='button';const shareBox=element('div');copy.addEventListener('click',()=>share(item.id,shareBox));actions.append(copy);actionSection.append(actions,shareBox);root.append(actionSection);
     const reporting=element('details','detail-section report-panel');reporting.id='report-panel';reporting.append(element('summary','','¿Encontraste información para revisar?'));
     const form=element('form','report-form');form.noValidate=true;

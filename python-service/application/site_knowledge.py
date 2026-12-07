@@ -47,6 +47,10 @@ def named_event(text, items, today):
     return candidates[0] if candidates else None
 
 FAQ = [
+ (r'\b(business|plan para (empresas|organizaciones)|publicar (mi |un |una )?(evento|actividad)|soy (una )?(empresa|organizacion)|tarifa.*empresa)\b',
+  'Business es la propuesta para organizaciones: S/ 2.000 al año. Contempla gestión de catálogo y promociones, indicadores agrupados de preferencias y acompañamiento del equipo. En Para organizaciones puedes preparar, guardar en este navegador y descargar un borrador de actividad. Todavía no se publica automáticamente, no hay acceso a datos personales de visitantes y no se contrata ni cobra el plan.'),
+ (r'\b(premium|suscripciones|suscripcion|planes de pago|planes disponibles)\b',
+  'Explorar, consultar apoyos, usar AccesI y guardar visitas es gratuito. Premium es una propuesta de S/ 45 al mes, con reservas anticipadas, promociones y prioridad en localidades participantes, según las condiciones del organizador. Business es la propuesta de S/ 2.000 al año para organizaciones. Puedes compararlos en Planes. Los beneficios de pago todavía no se activan ni se cobran; una visita guardada no es una reserva.'),
  (r'como (funciona|uso|utilizo).*(pagina|plataforma|web)',
   'Busca una actividad en el catálogo, combina fecha, precio y apoyos, y abre Ver ficha y accesibilidad. La ficha permite revisar fuente y alcance de cada apoyo, guardar la función en Mi visita y consultar las entradas con el organizador. También puedes usar el chat, Escuchar esta página y los ajustes de Accesibilidad del menú.'),
  (r'que (apoyos|accesibilidad|servicios de accesibilidad).*(hay|ofrec|tienen|muestra)|cuales son los apoyos',
@@ -54,7 +58,7 @@ FAQ = [
  (r'(que es|para que sirve|en que consiste|objetivo de).*(culturaaccesible|pagina|plataforma|proyecto|web)',
   'CulturaAccesible Lima reúne actividades culturales y sus condiciones de accesibilidad. Puedes buscar una función, revisar sus apoyos y fuentes y guardarla en Mi visita para planificar tu salida. Es un proyecto académico; las entradas se consultan con el organizador.'),
  (r'(cuanto cuesta|es (?:gratis|gratuit[ao])|hay que pagar|cobran|suscripcion|premium).*(pagina|plataforma|web|servicio|usar)|(?:pagina|plataforma).*(grat(?:is|uit)|paga)|\bfreemium\b',
-  'Explorar esta página, usar el chat y guardar funciones es gratuito. Cada actividad puede tener su propia tarifa, indicada en la ficha. Actualmente no hay suscripción, cobros ni plan premium implementados.'),
+  'Explorar esta página, usar el chat y guardar funciones es gratuito. Cada actividad puede tener su propia tarifa, indicada en la ficha. En Planes puedes ver las propuestas Premium de S/ 45 al mes y Business de S/ 2.000 al año. Todavía no se contratan ni se cobran suscripciones.'),
  (r'\b(olvide|recuperar|restablecer|cambiar)\b.*\b(contrasena|clave)\b',
   'Esta versión de prueba todavía no permite recuperar ni cambiar la contraseña por correo. Si recuerdas la contraseña, entra en Mi cuenta; si no, puedes seguir explorando y guardar una visita en este navegador sin registrarte.'),
  (r'\b(registrarme|registrar|registrarse|registro|contrasena|iniciar sesion|inicio sesion|inici[ao]r? mi sesion|loguearme|login|cerrar sesion|cierro sesion)\b|\b(crear|creo|crearme|abrir|abrirme|necesito|tengo|hacer|hago|usar) (una |mi |la )?cuenta\b',
