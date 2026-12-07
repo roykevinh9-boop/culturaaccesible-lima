@@ -21,6 +21,8 @@ Para revisar los paquetes MVC Java y la separación de lenguajes sin iniciar ser
 
 ## Documentación vigente
 
+- [API REST, MVC y procedimientos](docs/API_REST_y_procedimientos.md): rutas HTTP, contratos SQL y alcance final del MVP3.
+- [Retroalimentación profesional](docs/Retroalimentacion-experto-MVP3.md): recomendaciones, cambios y verificaciones de la iteración.
 - `ESTRUCTURA.md`: árbol de carpetas MVC y funcionamiento de la barra de apoyos.
 - `docs/Arquitectura_actual.md`: MVC, módulos y límites de la separación de capas.
 - `docs/Diseno_visual.md`: colores semánticos y validación de contraste.
