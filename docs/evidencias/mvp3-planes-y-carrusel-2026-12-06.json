@@ -1,0 +1,47 @@
+{
+  "url": "http://127.0.0.1:8089",
+  "testedAt": "2026-12-07T03:32:25.682Z",
+  "tests": [
+    {
+      "name": "Catálogo sin planes al pie; enlaces a página independiente",
+      "passed": true
+    },
+    {
+      "name": "Carrusel: todas las diapositivas tienen imagen cargada e información",
+      "passed": true
+    },
+    {
+      "name": "Página de planes sin etiquetas «propuesta»",
+      "passed": true
+    },
+    {
+      "name": "Pestañas por teclado, diálogos con Escape y foco restituido",
+      "passed": true
+    },
+    {
+      "name": "Ficha completa, vista previa en vivo y descarga con los datos nuevos",
+      "passed": true
+    },
+    {
+      "name": "Contacto prepara y copia un mensaje con la ficha; destinatario verificado sin enviar correos",
+      "passed": true
+    },
+    {
+      "name": "Borrador recuperable y borrado explícito",
+      "passed": true
+    },
+    {
+      "name": "Vista 390 px con texto al 125 % y paleta azul/ámbar",
+      "passed": true
+    },
+    {
+      "name": "Vista 320 px con texto al 125 % y paleta azul/ámbar",
+      "passed": true
+    },
+    {
+      "name": "Sin errores JavaScript en catálogo ni planes",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

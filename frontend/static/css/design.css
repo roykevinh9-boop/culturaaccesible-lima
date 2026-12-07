@@ -216,8 +216,9 @@ button:disabled { cursor:default; opacity:.5; }
 .trust-states { gap:24px; }
 .trust-states p { font-size:.85rem; line-height:1.7; }
 .state { border-radius:4px; font-size:.76rem; line-height:1.5; }
-.site-footer { background:var(--white); border-top:1px solid var(--line); padding-block:32px; }
-.footer-layout p { font-size:.78rem; }
+.site-footer { background:var(--white); color:var(--ink); border-top:1px solid var(--line); padding-block:32px; }
+.footer-layout p { font-size:.78rem; color:var(--muted); }
+.footer-brand span { color:var(--action); }
 dialog { border:1px solid var(--line); border-radius:7px; box-shadow:none; color:var(--ink); background:var(--paper); max-width:calc(100% - 24px); max-height:92dvh; }
 dialog::backdrop { background:#172b2799; backdrop-filter:none; }
 .icon-button { display:inline-grid; place-items:center; min-width:44px; width:44px; min-height:44px; height:44px; border:1px solid var(--line); border-radius:5px; color:var(--ink); background:var(--white); line-height:1; }

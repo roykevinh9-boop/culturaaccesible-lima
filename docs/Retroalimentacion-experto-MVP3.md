@@ -24,3 +24,15 @@ AccesI explica los dos planes y distingue la propuesta comercial de las funcione
 - Cuarenta y dos pruebas aprobadas del conocimiento del sitio en Python, incluyendo seis consultas nuevas sobre Premium y Business.
 
 Se conserva la denominación MVP3: estos cambios responden a retroalimentación sobre la misma versión y no requieren crear un MVP4. En el informe pueden documentarse como «Iteración del MVP3 tras la revisión del experto». Solo se describirán como implementadas las funciones comprobadas.
+
+## Página independiente de planes y contacto
+
+La comparación de planes y el recorrido de organizaciones se trasladaron a `/planes.html`, con pestañas «Para personas» y «Business». El catálogo ya no incorpora estos bloques al pie. Se retiró la etiqueta «propuesta» de los títulos y precios; la contratación en línea y el estado de los beneficios siguen explicados junto a las acciones correspondientes.
+
+La ficha de Business incorpora disciplina, distrito, dirección, horario, condiciones de ingreso, enlace de entradas, promociones y correo de la organización. Presenta una vista previa que se actualiza al escribir y permite guardar, recuperar, descargar e imprimir el borrador. «Contactar al equipo» prepara un mensaje con los datos de la actividad para abrirlo en la aplicación de correo del visitante, o copiarlo. No envía correos ni afirma que se haya recibido una solicitud. El equipo revisa las fichas antes de su publicación.
+
+## Carrusel de portada
+
+Solo admite fichas con título, fecha, recinto, distrito e imagen HTTPS. Comprueba que la imagen cargue y omite las ausentes o fallidas. Un fallo posterior elimina la diapositiva y ajusta sus controles. El catálogo conserva las fichas excluidas del carrusel. Si solo carga una imagen, la portada muestra una única ficha sin flechas; si ninguna carga, no muestra un cuadro vacío.
+
+La revisión de navegador confirmó diez comprobaciones de la nueva navegación, ficha, contacto y vistas móviles. Un escenario controlado adicional comprobó el desplazamiento entre imágenes válidas, la exclusión de enlaces rotos y la recuperación tras fallos de imagen. Estos datos controlados no se publican como actividades reales.

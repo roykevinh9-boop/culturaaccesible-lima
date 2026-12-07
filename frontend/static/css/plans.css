@@ -1,0 +1,73 @@
+.plans-page .nav-explore { background:none; color:var(--action); }
+.plans-page .nav a[aria-current=page] { color:var(--action); border-bottom:2px solid var(--action); text-decoration:none; }
+.plans-intro { padding-block:32px 35px; }
+.plans-back { display:inline-flex; min-height:44px; align-items:center; color:var(--muted); font-size:.86rem; text-underline-offset:4px; margin-bottom:24px; }
+.plans-intro .eyebrow { margin-bottom:15px; }
+.plans-intro h1 { font-family:Georgia,serif; font-weight:400; font-size:clamp(2.35rem,4vw,3.7rem); letter-spacing:-1.5px; line-height:1.15; margin:0 0 20px; }
+.plans-intro h1 em { color:var(--action); }
+.plans-intro > p:last-child { color:var(--muted); margin:0; font-size:1rem; }
+.plans-tabs { display:flex; gap:8px; border-bottom:1px solid var(--line); }
+.plans-tabs [role=tab] { background:none; border:0; border-bottom:3px solid transparent; border-radius:0; color:var(--muted); font-size:.95rem; font-weight:650; min-height:54px; padding:13px 24px; margin-bottom:-1px; }
+.plans-tabs [aria-selected=true] { color:var(--action); border-color:var(--action); background:var(--soft); }
+.plans-tabs [role=tab]:hover { background:var(--soft); }
+.plans-page .membership-section { padding-block:38px 58px; border:0; }
+.plans-page .business-section { border-top:0; padding-block:45px 60px; background:var(--paper); }
+.plans-page .business-copy > .secondary-button { margin:10px 0 0 8px; }
+.plans-page .business-caption { max-width:470px; }
+.plans-page .business-benefits { padding:25px 30px; background:var(--soft); border:1px solid var(--line); border-radius:8px; }
+.plans-page .business-benefits li { gap:16px; padding-block:16px; }
+.plans-page .business-benefit-note { font-size:.8rem; }
+.business-dialog { width:min(1090px,calc(100% - 32px)); }
+.business-dialog-layout { display:grid; grid-template-columns:minmax(0,1.65fr) minmax(260px,1fr); gap:28px; align-items:start; }
+.business-dialog-layout .business-form { margin-top:0; min-width:0; }
+.business-form fieldset { min-width:0; border:0; padding:0 0 24px; margin:12px 0 20px; border-bottom:1px solid var(--line); }
+.business-form fieldset > legend { width:100%; margin-bottom:18px; color:var(--ink); font-weight:750; font-size:1rem; }
+.business-form legend > span { display:inline-block; padding:3px 7px; margin-right:8px; background:var(--soft); color:var(--action); border-radius:3px; font-size:.8rem; }
+.business-form fieldset > .field + .field { margin-top:16px; }
+.business-form select { width:100%; min-height:46px; border:1px solid var(--line); background:var(--white); padding:10px; font:inherit; color:var(--ink); font-size:.9rem; }
+.business-preview { position:sticky; top:0; background:var(--soft); border:1px solid var(--line); padding:23px; border-radius:7px; overflow-wrap:anywhere; }
+.business-preview .preview-label { font-size:.65rem; font-weight:750; letter-spacing:1px; padding-bottom:15px; border-bottom:1px solid var(--line); }
+.preview-event-type { font-size:.8rem; color:var(--action); font-weight:650; margin:18px 0 10px; }
+.business-preview h3 { font-family:Georgia,serif; font-size:1.75rem; font-weight:400; line-height:1.2; margin:0 0 13px; }
+.preview-venue { color:var(--muted); font-size:.92rem; }
+.business-preview dl { margin-block:22px; }
+.business-preview dl > div { border-top:1px solid var(--line); padding:10px 0; }
+.business-preview dt { color:var(--muted); font-size:.75rem; }
+.business-preview dd { margin:3px 0 0; font-size:.92rem; }
+.business-preview h4 { font-size:.87rem; margin:20px 0 7px; }
+.business-preview h4 + p { font-size:.84rem; white-space:pre-line; }
+.preview-source { font-size:.75rem; border-top:1px solid var(--line); padding-top:14px; color:var(--muted); }
+.preview-note { font-size:.72rem; color:var(--muted); margin-top:15px; }
+.business-dialog #business-print { min-height:44px; }
+.contact-direct { overflow-wrap:anywhere; border-top:1px solid var(--line); padding-top:18px; }
+#business-contact-form > .field { margin-bottom:17px; }
+#business-contact-form [aria-invalid=true] { border-color:var(--focus); }
+.hero-layout.hero-text-only { grid-template-columns:1fr; }
+@media(max-width:850px) {
+ .business-dialog-layout { grid-template-columns:1fr; }
+ .business-preview { position:static; }
+ .plans-page .business-copy > .secondary-button { margin-left:0; }
+}
+@media(max-width:760px) {
+ .plans-page .site-header .nav nav > a { display:inline-flex; min-height:44px; padding:7px; font-size:.8rem; }
+ .plans-page .site-header .nav { height:auto; }
+ .plans-intro { padding-block:22px 28px; }
+ .plans-back { margin-bottom:13px; }
+ .plans-intro h1 { letter-spacing:-1px; }
+ .plans-tabs { gap:0; }
+ .plans-tabs [role=tab] { flex:1; font-size:.8rem; padding:12px 8px; }
+ .plans-page .membership-section { padding-top:28px; }
+ .plans-page .business-benefits { padding:20px; }
+ .business-preview { padding:20px; }
+ .business-dialog { padding:22px; }
+}
+@media print {
+ body.printing-business > * { display:none!important; }
+ body.printing-business > #business-dialog { display:block!important; position:static; max-height:none; width:100%; height:auto; padding:0; border:0; box-shadow:none; overflow:visible; }
+ body.printing-business #business-dialog > :not(.business-dialog-layout) { display:none!important; }
+ body.printing-business .business-dialog-layout { display:block; }
+ body.printing-business .business-dialog-layout > form { display:none; }
+ body.printing-business .business-preview { position:static; border:0; color:#111; background:#fff; font-size:12pt; }
+ body.printing-business .business-preview button { display:none; }
+ body.printing-business dialog::backdrop { display:none; }
+}

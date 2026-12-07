@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
-import {BusinessDraft,validateDraft,draftText} from '../frontend/models/business-draft.js';
+import {BusinessDraft,validateDraft,draftText,normalizeDraft} from '../frontend/models/business-draft.js';
+import {contactMailto,contactMessage,teamEmail} from '../frontend/models/business-contact.js';
 const valid={organization:'Museo de prueba',title:'Visita de prueba',date:'2026-12-10',source:'https://example.org/actividad',supports:'Interpretación por confirmar; consultar la fuente.'};
 assert.equal(validateDraft(valid),null);
 assert.equal(validateDraft({...valid,date:'2026-02-30'}).field,'date');
@@ -7,7 +8,7 @@ assert.equal(validateDraft({...valid,source:'javascript:alert(1)'}).field,'sourc
 assert.equal(validateDraft({...valid,source:'https://usuario:clave@example.org/'}).field,'source');
 assert.equal(validateDraft({...valid,title:'   '}).field,'title');
 const memory=new Map();const storage={getItem:key=>memory.get(key),setItem:(key,value)=>memory.set(key,value),removeItem:key=>memory.delete(key)};
-const model=new BusinessDraft(storage);model.save(valid);assert.deepEqual(model.load(),valid);
+const model=new BusinessDraft(storage);model.save(valid);assert.deepEqual(model.load(),normalizeDraft(valid));
 const copy=new BusinessDraft(storage);assert.equal(copy.load().title,valid.title);
 copy.clear();assert.equal(model.load().title,'');
 storage.setItem('cal-business-draft-v1','{corrupto');assert.equal(model.load().title,'');
@@ -15,4 +16,10 @@ storage.setItem('cal-business-draft-v1','null');assert.equal(model.load().title,
 assert.equal(new BusinessDraft().load().title,'');
 assert.throws(()=>new BusinessDraft().save(valid));
 assert.match(draftText(valid),/No publicado/);assert.match(draftText(valid),/por confirmar/);
+assert.equal(validateDraft({...valid,booking:'javascript:alert(1)'}).field,'booking');
+assert.equal(validateDraft({...valid,time:'25:00'}).field,'time');
+assert.equal(validateDraft({...valid,email:'correo incorrecto'}).field,'email');
+const mailto=new URL(contactMailto({organization:'Museo &bcc=otro@example.test',email:'contacto@example.test',message:'Quiero conocer Business.'}));
+assert.equal(mailto.pathname,teamEmail);assert.equal(mailto.searchParams.has('bcc'),false);
+assert.match(contactMessage({organization:'Museo',email:'contacto@example.test',message:'Hola'}),/contacto@example.test/);
 console.log('Borrador: validación, enlaces seguros, recuperación y descarga comprobados.');

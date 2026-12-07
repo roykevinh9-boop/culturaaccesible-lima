@@ -1,4 +1,5 @@
 import { $, element } from '../views/catalog-view.js';
+import {featuredEvents} from '../models/hero-events.js';
 
 const rotationMs = 6500;
 const dateLabel = new Intl.DateTimeFormat('es-PE', {
@@ -13,6 +14,7 @@ export async function startHeroCarousel(model,openEvent) {
   let paused = reducedMotion.matches || document.documentElement.classList.contains('reduce-motion');
   let hover = false;
   let index = 0;
+  let timer;
 
   let items;
   try {
@@ -20,14 +22,15 @@ export async function startHeroCarousel(model,openEvent) {
   } catch {
     return;
   }
-  const seen = new Set();
-  const featured = items.filter(item => {
-    const title = item.title.trim().toLocaleLowerCase('es');
-    if (seen.has(title)) return false;
-    seen.add(title);
-    return true;
-  }).slice(0, 10);
-  if (!featured.length) return;
+  const candidates=featuredEvents(items);
+  // Comprobar la carga evita diapositivas vacías o imágenes rotas.
+  const loaded=await Promise.all(candidates.map(item=>new Promise(resolve=>{
+    const probe=new Image();const timer=setTimeout(()=>resolve(null),6000);
+    probe.onload=()=>{clearTimeout(timer);resolve(probe.naturalWidth>0?item:null);};
+    probe.onerror=()=>{clearTimeout(timer);resolve(null);};probe.src=item.image_url;
+  })));
+  const featured=loaded.filter(Boolean);
+  if (!featured.length) {root.hidden=true;root.closest('.hero-layout')?.classList.add('hero-text-only');return;}
 
   const slides = featured.map((item, position) => {
     const slide = element('figure', 'hero-photo hero-event');
@@ -35,9 +38,6 @@ export async function startHeroCarousel(model,openEvent) {
     slide.setAttribute('aria-roledescription', 'diapositiva');
     slide.setAttribute('aria-label', (position + 1) + ' de ' + featured.length);
     const art = element('div', 'hero-event-art');
-    const fallback = element('div', 'hero-event-fallback', item.category);
-    fallback.setAttribute('aria-hidden', 'true');
-    art.append(fallback);
     let photo;
     try {
       const url = new URL(item.image_url);
@@ -46,12 +46,12 @@ export async function startHeroCarousel(model,openEvent) {
         photo.alt = item.image_alt || '';
         photo.loading = position === 0 ? 'eager' : 'lazy';
         photo.decoding = 'async';
-        photo.addEventListener('error', () => photo.remove(), {once: true});
+        photo.addEventListener('error', () => removeBrokenSlide(slide), {once: true});
         photo.src = url.href;
         art.append(photo);
       }
     } catch {
-      // Las fichas sin imagen muestran su disciplina.
+      // Solo se seleccionan imágenes HTTPS comprobadas previamente.
     }
     const caption = element('figcaption');
     const date = dateLabel.format(new Date(item.date + 'T12:00:00Z'));
@@ -74,9 +74,17 @@ export async function startHeroCarousel(model,openEvent) {
   });
   viewport.replaceChildren(...slides);
 
+  function removeBrokenSlide(slide){
+    const position=slides.indexOf(slide);if(position<0)return;
+    slides.splice(position,1);slide.remove();
+    if(!slides.length){clearInterval(timer);root.hidden=true;root.closest('.hero-layout')?.classList.add('hero-text-only');return;}
+    index=Math.min(index,slides.length-1);$('hero-controls').hidden=slides.length<2;goTo(index);
+  }
+
   function updatePosition() {
     $('hero-position').textContent = (index + 1) + ' / ' + slides.length;
     slides.forEach((slide, n) => {
+      slide.setAttribute('aria-label',(n+1)+' de '+slides.length);
       slide.querySelector('a').tabIndex = n === index ? 0 : -1;
       slide.inert = n !== index;
     });
@@ -108,7 +116,6 @@ export async function startHeroCarousel(model,openEvent) {
 
   $('hero-prev').addEventListener('click', () => manualStep(-1));
   $('hero-next').addEventListener('click', () => manualStep(1));
-  let timer;
   function schedule() {
     clearInterval(timer);
     timer = setInterval(() => {

@@ -1,4 +1,5 @@
 /* Personas y organizaciones comparten identidad, con recorridos diferenciados. */
+.hero-layout.hero-text-only { grid-template-columns:1fr; }
 .audience-section { display:grid; grid-template-columns:1fr 1fr; gap:0; padding-block:23px; }
 .audience-link { display:flex; gap:18px; align-items:center; padding:14px 24px 14px 0; color:var(--ink); text-decoration:none; min-width:0; }
 .audience-link + .audience-link { border-left:1px solid var(--line); padding-left:30px; }
